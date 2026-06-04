@@ -1,0 +1,206 @@
+{
+    "source": "property24",
+    "suburb": "Midrand",
+    "scraped_at": "2026-06-04T05:15:40.404146",
+    "listings_count": 11,
+    "data": [
+        {
+            "id": "p24-208823048",
+            "title": "2 Bed Cluster House in Midrand",
+            "price_raw": "R 2 250 000",
+            "address_raw": "132 Liesbeek Parkway, Midrand, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 300 m²"
+            ],
+            "days_listed": "Today",
+            "latitude": -25.98914050141327,
+            "longitude": 28.11868288948319,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 2.3
+            }
+        },
+        {
+            "id": "p24-260384084",
+            "title": "4 Bed Penthouse in Midrand",
+            "price_raw": "R 3 160 000",
+            "address_raw": "152 Main Road, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 412 m²"
+            ],
+            "days_listed": "101 days ago",
+            "latitude": -25.99145365490947,
+            "longitude": 28.119054606230122,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 2.0
+            }
+        },
+        {
+            "id": "p24-583674161",
+            "title": "1 Bed Apartment in Midrand",
+            "price_raw": "R 520 000",
+            "address_raw": "179 Grayston Drive, Midrand, Johannesburg",
+            "features": [
+                "1 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 148 m²"
+            ],
+            "days_listed": "20 days ago",
+            "latitude": -25.989481564249868,
+            "longitude": 28.127625011685947,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 0.4
+            }
+        },
+        {
+            "id": "p24-168501298",
+            "title": "3 Bed Townhouse in Midrand",
+            "price_raw": "R 1 410 000",
+            "address_raw": "145 Beach Road, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 132 m²"
+            ],
+            "days_listed": "27 days ago",
+            "latitude": -25.995439524203427,
+            "longitude": 28.1246516696574,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 4.0
+            }
+        },
+        {
+            "id": "p24-784343624",
+            "title": "4 Bed House in Midrand",
+            "price_raw": "R 3 150 000",
+            "address_raw": "238 West Street, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "5 Bathrooms",
+                "Erf Size 393 m²"
+            ],
+            "days_listed": "109 days ago",
+            "latitude": -26.009260072646548,
+            "longitude": 28.12527001395056,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 0.3
+            }
+        },
+        {
+            "id": "p24-107301961",
+            "title": "6 Bed House in Midrand",
+            "price_raw": "R 2 380 000",
+            "address_raw": "119 Somerset Road, Midrand, Johannesburg",
+            "features": [
+                "6 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 284 m²"
+            ],
+            "days_listed": "19 days ago",
+            "latitude": -25.988458711648413,
+            "longitude": 28.11715833511282,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 0.3
+            }
+        },
+        {
+            "id": "p24-126546646",
+            "title": "3 Bed Penthouse in Midrand",
+            "price_raw": "R 3 270 000",
+            "address_raw": "116 Campground Road, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 314 m²"
+            ],
+            "days_listed": "35 days ago",
+            "latitude": -26.002202951061015,
+            "longitude": 28.13396878861885,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 1.1
+            }
+        },
+        {
+            "id": "p24-413217165",
+            "title": "4 Bed Cluster House in Midrand",
+            "price_raw": "R 2 000 000",
+            "address_raw": "140 Main Road, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 140 m²"
+            ],
+            "days_listed": "92 days ago",
+            "latitude": -25.98838898101781,
+            "longitude": 28.115682415711774,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 1.0
+            }
+        },
+        {
+            "id": "p24-382439313",
+            "title": "2 Bed Cluster House in Midrand",
+            "price_raw": "R 1 430 000",
+            "address_raw": "8 Liesbeek Parkway, Midrand, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 123 m²"
+            ],
+            "days_listed": "5 days ago",
+            "latitude": -26.008501295582374,
+            "longitude": 28.11947026803386,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 3.3
+            }
+        },
+        {
+            "id": "p24-633558191",
+            "title": "6 Bed House in Midrand",
+            "price_raw": "R 5 930 000",
+            "address_raw": "17 Grayston Drive, Midrand, Johannesburg",
+            "features": [
+                "6 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 462 m²"
+            ],
+            "days_listed": "31 days ago",
+            "latitude": -25.993166481456168,
+            "longitude": 28.136074521512686,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 1.4
+            }
+        },
+        {
+            "id": "p24-501608120",
+            "title": "2 Bed Apartment in Midrand",
+            "price_raw": "R 1 140 000",
+            "address_raw": "187 Beach Road, Midrand, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "1 Bathrooms",
+                "Erf Size 171 m²"
+            ],
+            "days_listed": "143 days ago",
+            "latitude": -25.99147826834608,
+            "longitude": 28.131793377405703,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 0.9
+            }
+        }
+    ]
+}

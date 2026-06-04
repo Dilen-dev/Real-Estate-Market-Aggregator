@@ -1,0 +1,232 @@
+{
+    "source": "privateproperty",
+    "suburb": "Sandton",
+    "scraped_at": "2026-06-04T05:15:40.388078",
+    "listings_count": 14,
+    "data": [
+        {
+            "listing_id": "PP-205393",
+            "heading": "Stunning 4 BR Cluster House - Sandton",
+            "asking_price": "R 3980000",
+            "location_name": "98 Main Road, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "179 m²",
+            "time_on_market": "49 days",
+            "geo": {
+                "lat": -26.116102804810506,
+                "lon": 28.046518347223905
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.8 km"
+        },
+        {
+            "listing_id": "PP-369387",
+            "heading": "Stunning 5 BR House - Sandton",
+            "asking_price": "R10860k",
+            "location_name": "132 Grayston Drive, Sandton",
+            "bed_count": "5 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "323 sqm",
+            "time_on_market": "38 days",
+            "geo": {
+                "lat": -26.11510657194365,
+                "lon": 28.065392854686888
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.5 km"
+        },
+        {
+            "listing_id": "PP-868175",
+            "heading": "Stunning 6 BR House - Sandton",
+            "asking_price": "R 13110000",
+            "location_name": "178 Main Road, Sandton",
+            "bed_count": "6 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "517 m²",
+            "time_on_market": "9 days",
+            "geo": {
+                "lat": -26.108169116569343,
+                "lon": 28.05211639262261
+            },
+            "school_rating_index": 9,
+            "school_dist": "1.9 km"
+        },
+        {
+            "listing_id": "PP-154244",
+            "heading": "Stunning 2 BR Apartment - Sandton",
+            "asking_price": "R 2210000",
+            "location_name": "12 Beach Road, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "99 Square Meters",
+            "time_on_market": "69 days",
+            "geo": {
+                "lat": -26.119417713750366,
+                "lon": 28.05807537974933
+            },
+            "school_rating_index": 9,
+            "school_dist": "2.5 km"
+        },
+        {
+            "listing_id": "PP-748305",
+            "heading": "Stunning 2 BR Cluster House - Sandton",
+            "asking_price": "R 3580000",
+            "location_name": "212 Rivonia Road, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "153 sqm",
+            "time_on_market": "1 days",
+            "geo": {
+                "lat": -26.100071517468866,
+                "lon": 28.047045374716312
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.0 km"
+        },
+        {
+            "listing_id": "PP-614600",
+            "heading": "Stunning 3 BR Townhouse - Sandton",
+            "asking_price": "R 5490000",
+            "location_name": "137 Grayston Drive, Sandton",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "187 m²",
+            "time_on_market": "11 days",
+            "geo": {
+                "lat": -26.10082244910395,
+                "lon": 28.062185264443176
+            },
+            "school_rating_index": 9,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-477063",
+            "heading": "Stunning 3 BR Penthouse - Sandton",
+            "asking_price": "R 6170000",
+            "location_name": "128 Main Road, Sandton",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "293 m²",
+            "time_on_market": "39 days",
+            "geo": {
+                "lat": -26.101501678400403,
+                "lon": 28.059346197316728
+            },
+            "school_rating_index": 10,
+            "school_dist": "1.3 km"
+        },
+        {
+            "listing_id": "PP-348787",
+            "heading": "Stunning 2 BR Apartment - Sandton",
+            "asking_price": "R3520k",
+            "location_name": "124 Main Road, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "110 sqm",
+            "time_on_market": "23 days",
+            "geo": {
+                "lat": -26.11536318739616,
+                "lon": 28.068680244484383
+            },
+            "school_rating_index": 9,
+            "school_dist": "1.6 km"
+        },
+        {
+            "listing_id": "PP-649127",
+            "heading": "Stunning 4 BR Cluster House - Sandton",
+            "asking_price": "R 5800000",
+            "location_name": "145 Main Road, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "167 Square Meters",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -26.11084979305848,
+                "lon": 28.061450355542082
+            },
+            "school_rating_index": 8,
+            "school_dist": "4.4 km"
+        },
+        {
+            "listing_id": "PP-694328",
+            "heading": "Stunning 2 BR Cluster House - Sandton",
+            "asking_price": "R 5190000",
+            "location_name": "154 William Nicol Drive, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "157 Square Meters",
+            "time_on_market": "30 days",
+            "geo": {
+                "lat": -26.11065034933048,
+                "lon": 28.048329183753935
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.1 km"
+        },
+        {
+            "listing_id": "PP-167744",
+            "heading": "Stunning 2 BR Apartment - Sandton",
+            "asking_price": "R 2510000",
+            "location_name": "113 Main Road, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "103 m²",
+            "time_on_market": "14 days",
+            "geo": {
+                "lat": -26.115493449578285,
+                "lon": 28.046697676258404
+            },
+            "school_rating_index": 9,
+            "school_dist": "0.2 km"
+        },
+        {
+            "listing_id": "PP-487145",
+            "heading": "Stunning 3 BR Apartment - Sandton",
+            "asking_price": "R 960000",
+            "location_name": "18 Jan Smuts Avenue, Sandton",
+            "bed_count": "3 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "45 Square Meters",
+            "time_on_market": "11 days",
+            "geo": {
+                "lat": -26.108165708228004,
+                "lon": 28.054688988956478
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.2 km"
+        },
+        {
+            "listing_id": "PP-958575",
+            "heading": "Stunning 4 BR Penthouse - Sandton",
+            "asking_price": "R 7640000",
+            "location_name": "107 Somerset Road, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "364 m²",
+            "time_on_market": "32 days",
+            "geo": {
+                "lat": -26.107847786145435,
+                "lon": 28.047157886954437
+            },
+            "school_rating_index": 10,
+            "school_dist": "0.5 km"
+        },
+        {
+            "listing_id": "PP-115473",
+            "heading": "Stunning 2 BR Apartment - Sandton",
+            "asking_price": "R 2810000",
+            "location_name": "72 Helen Joseph Street, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "97 m²",
+            "time_on_market": "35 days",
+            "geo": {
+                "lat": -26.10954968888368,
+                "lon": 28.05279558164894
+            },
+            "school_rating_index": 8,
+            "school_dist": "4.2 km"
+        }
+    ]
+}

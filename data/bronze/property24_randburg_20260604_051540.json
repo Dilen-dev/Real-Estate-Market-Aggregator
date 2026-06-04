@@ -1,0 +1,152 @@
+{
+    "source": "property24",
+    "suburb": "Randburg",
+    "scraped_at": "2026-06-04T05:15:40.388078",
+    "listings_count": 8,
+    "data": [
+        {
+            "id": "p24-676155370",
+            "title": "4 Bed Townhouse in Randburg",
+            "price_raw": "R 1 680 000",
+            "address_raw": "243 Jan Smuts Avenue, Randburg, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 139 m²"
+            ],
+            "days_listed": "150 days ago",
+            "latitude": -26.0986817541137,
+            "longitude": 27.98423934191143,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 4.5
+            }
+        },
+        {
+            "id": "p24-329110507",
+            "title": "4 Bed Cluster House in Randburg",
+            "price_raw": "R 1 870 000",
+            "address_raw": "217 Beach Road, Randburg, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 234 m²"
+            ],
+            "days_listed": "14 days ago",
+            "latitude": -26.091371166523675,
+            "longitude": 27.967938609687867,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 0.8
+            }
+        },
+        {
+            "id": "p24-692536742",
+            "title": "4 Bed Cluster House in Randburg",
+            "price_raw": "R 2 310 000",
+            "address_raw": "62 Somerset Road, Randburg, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 211 m²"
+            ],
+            "days_listed": "3 days ago",
+            "latitude": -26.091225164542923,
+            "longitude": 27.97185761266545,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 3.6
+            }
+        },
+        {
+            "id": "p24-968741843",
+            "title": "1 Bed Apartment in Randburg",
+            "price_raw": "R 990 000",
+            "address_raw": "108 Campground Road, Randburg, Johannesburg",
+            "features": [
+                "1 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 65 m²"
+            ],
+            "days_listed": "52 days ago",
+            "latitude": -26.100220663676307,
+            "longitude": 27.96709324013381,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 4.1
+            }
+        },
+        {
+            "id": "p24-943114304",
+            "title": "4 Bed Cluster House in Randburg",
+            "price_raw": "R 2 390 000",
+            "address_raw": "33 Jan Smuts Avenue, Randburg, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 301 m²"
+            ],
+            "days_listed": "3 days ago",
+            "latitude": -26.083132631519717,
+            "longitude": 27.97284757572421,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 3.6
+            }
+        },
+        {
+            "id": "p24-826464576",
+            "title": "3 Bed House in Randburg",
+            "price_raw": "R 2 830 000",
+            "address_raw": "191 Campground Road, Randburg, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 317 m²"
+            ],
+            "days_listed": "62 days ago",
+            "latitude": -26.083596502220978,
+            "longitude": 27.97816259767025,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 1.0
+            }
+        },
+        {
+            "id": "p24-594208837",
+            "title": "2 Bed Cluster House in Randburg",
+            "price_raw": "R 2 390 000",
+            "address_raw": "175 Main Road, Randburg, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 257 m²"
+            ],
+            "days_listed": "34 days ago",
+            "latitude": -26.105177379854407,
+            "longitude": 27.98328975107005,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 3.3
+            }
+        },
+        {
+            "id": "p24-736969347",
+            "title": "2 Bed Cluster House in Randburg",
+            "price_raw": "R 2 980 000",
+            "address_raw": "120 Helen Joseph Street, Randburg, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 220 m²"
+            ],
+            "days_listed": "49 days ago",
+            "latitude": -26.083034120541633,
+            "longitude": 27.977515481901733,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 3.9
+            }
+        }
+    ]
+}

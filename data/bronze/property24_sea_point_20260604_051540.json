@@ -1,0 +1,206 @@
+{
+    "source": "property24",
+    "suburb": "Sea Point",
+    "scraped_at": "2026-06-04T05:15:40.413978",
+    "listings_count": 11,
+    "data": [
+        {
+            "id": "p24-273111442",
+            "title": "3 Bed House in Sea Point",
+            "price_raw": "R 16 510 000",
+            "address_raw": "81 Main Road, Sea Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 528 m²"
+            ],
+            "days_listed": "6 days ago",
+            "latitude": -33.91112998999409,
+            "longitude": 18.398911181184225,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 4.0
+            }
+        },
+        {
+            "id": "p24-407868258",
+            "title": "3 Bed Apartment in Sea Point",
+            "price_raw": "R 2 360 000",
+            "address_raw": "104 Main Road, Sea Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 105 m²"
+            ],
+            "days_listed": "112 days ago",
+            "latitude": -33.92988703325577,
+            "longitude": 18.380014161424466,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 2.7
+            }
+        },
+        {
+            "id": "p24-424949064",
+            "title": "5 Bed Penthouse in Sea Point",
+            "price_raw": "R 8 070 000",
+            "address_raw": "70 West Street, Sea Point, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 327 m²"
+            ],
+            "days_listed": "5 days ago",
+            "latitude": -33.91474927770121,
+            "longitude": 18.393786394795683,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 1.6
+            }
+        },
+        {
+            "id": "p24-770907142",
+            "title": "3 Bed Townhouse in Sea Point",
+            "price_raw": "R 4 230 000",
+            "address_raw": "102 Helen Joseph Street, Sea Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 140 m²"
+            ],
+            "days_listed": "19 days ago",
+            "latitude": -33.92448646724349,
+            "longitude": 18.398740337068347,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 3.8
+            }
+        },
+        {
+            "id": "p24-843898549",
+            "title": "5 Bed House in Sea Point",
+            "price_raw": "R 9 940 000",
+            "address_raw": "162 Main Road, Sea Point, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 424 m²"
+            ],
+            "days_listed": "118 days ago",
+            "latitude": -33.92074153399047,
+            "longitude": 18.39626571147548,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 3.9
+            }
+        },
+        {
+            "id": "p24-979518159",
+            "title": "5 Bed Penthouse in Sea Point",
+            "price_raw": "R 9 860 000",
+            "address_raw": "141 Somerset Road, Sea Point, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 437 m²"
+            ],
+            "days_listed": "35 days ago",
+            "latitude": -33.91362901941941,
+            "longitude": 18.395131927674758,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 1.5
+            }
+        },
+        {
+            "id": "p24-130440613",
+            "title": "4 Bed Penthouse in Sea Point",
+            "price_raw": "R 6 450 000",
+            "address_raw": "16 Grayston Drive, Sea Point, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 303 m²"
+            ],
+            "days_listed": "24 days ago",
+            "latitude": -33.91240545859118,
+            "longitude": 18.393050548925657,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 0.3
+            }
+        },
+        {
+            "id": "p24-798205007",
+            "title": "2 Bed Townhouse in Sea Point",
+            "price_raw": "R 5 470 000",
+            "address_raw": "111 Liesbeek Parkway, Sea Point, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 175 m²"
+            ],
+            "days_listed": "138 days ago",
+            "latitude": -33.920473032382425,
+            "longitude": 18.400349134260363,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 2.7
+            }
+        },
+        {
+            "id": "p24-407983954",
+            "title": "3 Bed Townhouse in Sea Point",
+            "price_raw": "R 4 730 000",
+            "address_raw": "177 Rivonia Road, Sea Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 144 m²"
+            ],
+            "days_listed": "9 days ago",
+            "latitude": -33.9303289959118,
+            "longitude": 18.397018370758722,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 4.0
+            }
+        },
+        {
+            "id": "p24-816661823",
+            "title": "1 Bed Apartment in Sea Point",
+            "price_raw": "R 2 530 000",
+            "address_raw": "95 Main Road, Sea Point, Cape Town",
+            "features": [
+                "1 Bedrooms",
+                "1 Bathrooms",
+                "Erf Size 193 m²"
+            ],
+            "days_listed": "53 days ago",
+            "latitude": -33.922330290780906,
+            "longitude": 18.376816232203655,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 2.4
+            }
+        },
+        {
+            "id": "p24-319625439",
+            "title": "2 Bed Cluster House in Sea Point",
+            "price_raw": "R 3 370 000",
+            "address_raw": "235 Campground Road, Sea Point, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 245 m²"
+            ],
+            "days_listed": "148 days ago",
+            "latitude": -33.90925819418409,
+            "longitude": 18.397682358506007,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 0.3
+            }
+        }
+    ]
+}

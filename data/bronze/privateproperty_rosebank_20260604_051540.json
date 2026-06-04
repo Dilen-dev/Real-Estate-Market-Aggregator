@@ -1,0 +1,280 @@
+{
+    "source": "privateproperty",
+    "suburb": "Rosebank",
+    "scraped_at": "2026-06-04T05:15:40.399383",
+    "listings_count": 17,
+    "data": [
+        {
+            "listing_id": "PP-889626",
+            "heading": "Stunning 4 BR Cluster House - Rosebank",
+            "asking_price": "R4720k",
+            "location_name": "75 William Nicol Drive, Rosebank",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "200 Square Meters",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -26.140767093638075,
+                "lon": 28.049372963768988
+            },
+            "school_rating_index": 7,
+            "school_dist": "0.9 km"
+        },
+        {
+            "listing_id": "PP-840268",
+            "heading": "Stunning 4 BR Penthouse - Rosebank",
+            "asking_price": "R6560k",
+            "location_name": "201 William Nicol Drive, Rosebank",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "251 Square Meters",
+            "time_on_market": "48 days",
+            "geo": {
+                "lat": -26.153101783230813,
+                "lon": 28.037067305947875
+            },
+            "school_rating_index": 7,
+            "school_dist": "1.9 km"
+        },
+        {
+            "listing_id": "PP-184974",
+            "heading": "Stunning 1 BR Apartment - Rosebank",
+            "asking_price": "R 1830000",
+            "location_name": "142 Rivonia Road, Rosebank",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "55 m²",
+            "time_on_market": "13 days",
+            "geo": {
+                "lat": -26.14153780796488,
+                "lon": 28.042218700596525
+            },
+            "school_rating_index": 4,
+            "school_dist": "1.3 km"
+        },
+        {
+            "listing_id": "PP-137484",
+            "heading": "Stunning 4 BR House - Rosebank",
+            "asking_price": "R 18020000",
+            "location_name": "169 Main Road, Rosebank",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "587 sqm",
+            "time_on_market": "7 days",
+            "geo": {
+                "lat": -26.14056261243395,
+                "lon": 28.05293728818787
+            },
+            "school_rating_index": 7,
+            "school_dist": "3.2 km"
+        },
+        {
+            "listing_id": "PP-728096",
+            "heading": "Stunning 2 BR Apartment - Rosebank",
+            "asking_price": "R 1970000",
+            "location_name": "208 Main Road, Rosebank",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "69 Square Meters",
+            "time_on_market": "3 days",
+            "geo": {
+                "lat": -26.14513702366733,
+                "lon": 28.05425093181779
+            },
+            "school_rating_index": 4,
+            "school_dist": "3.3 km"
+        },
+        {
+            "listing_id": "PP-201745",
+            "heading": "Stunning 5 BR Penthouse - Rosebank",
+            "asking_price": "R11050k",
+            "location_name": "233 Somerset Road, Rosebank",
+            "bed_count": "5 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "363 sqm",
+            "time_on_market": "71 days",
+            "geo": {
+                "lat": -26.144438273376775,
+                "lon": 28.03210075816204
+            },
+            "school_rating_index": 7,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-616799",
+            "heading": "Stunning 3 BR Cluster House - Rosebank",
+            "asking_price": "R 4130000",
+            "location_name": "156 Helen Joseph Street, Rosebank",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "139 sqm",
+            "time_on_market": "44 days",
+            "geo": {
+                "lat": -26.146354679319682,
+                "lon": 28.044428794583794
+            },
+            "school_rating_index": 8,
+            "school_dist": "2.9 km"
+        },
+        {
+            "listing_id": "PP-641341",
+            "heading": "Stunning 4 BR Townhouse - Rosebank",
+            "asking_price": "R 5110000",
+            "location_name": "206 West Street, Rosebank",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "216 Square Meters",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -26.15637446402658,
+                "lon": 28.034671426882774
+            },
+            "school_rating_index": 8,
+            "school_dist": "4.1 km"
+        },
+        {
+            "listing_id": "PP-171768",
+            "heading": "Stunning 3 BR House - Rosebank",
+            "asking_price": "R 9000000",
+            "location_name": "206 Beach Road, Rosebank",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "308 Square Meters",
+            "time_on_market": "34 days",
+            "geo": {
+                "lat": -26.148361714027388,
+                "lon": 28.033690025442443
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.8 km"
+        },
+        {
+            "listing_id": "PP-234099",
+            "heading": "Stunning 3 BR Penthouse - Rosebank",
+            "asking_price": "R 6560000",
+            "location_name": "223 Main Road, Rosebank",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "226 sqm",
+            "time_on_market": "14 days",
+            "geo": {
+                "lat": -26.145603428777314,
+                "lon": 28.053422683975743
+            },
+            "school_rating_index": 6,
+            "school_dist": "2.6 km"
+        },
+        {
+            "listing_id": "PP-758319",
+            "heading": "Stunning 3 BR House - Rosebank",
+            "asking_price": "R 4820000",
+            "location_name": "178 Beach Road, Rosebank",
+            "bed_count": "3 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "229 m²",
+            "time_on_market": "15 days",
+            "geo": {
+                "lat": -26.144183934230824,
+                "lon": 28.045680989274693
+            },
+            "school_rating_index": 5,
+            "school_dist": "2.2 km"
+        },
+        {
+            "listing_id": "PP-505497",
+            "heading": "Stunning 4 BR House - Rosebank",
+            "asking_price": "R 14590000",
+            "location_name": "213 Campground Road, Rosebank",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "500 sqm",
+            "time_on_market": "86 days",
+            "geo": {
+                "lat": -26.1344948586842,
+                "lon": 28.03575167715983
+            },
+            "school_rating_index": 8,
+            "school_dist": "2.2 km"
+        },
+        {
+            "listing_id": "PP-576484",
+            "heading": "Stunning 3 BR Apartment - Rosebank",
+            "asking_price": "R 1730000",
+            "location_name": "87 Rivonia Road, Rosebank",
+            "bed_count": "3 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "56 sqm",
+            "time_on_market": "3 days",
+            "geo": {
+                "lat": -26.15143532331812,
+                "lon": 28.046115516729454
+            },
+            "school_rating_index": 6,
+            "school_dist": "0.4 km"
+        },
+        {
+            "listing_id": "PP-717741",
+            "heading": "Stunning 5 BR House - Rosebank",
+            "asking_price": "R 6440000",
+            "location_name": "148 Campground Road, Rosebank",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "267 m²",
+            "time_on_market": "24 days",
+            "geo": {
+                "lat": -26.150018966046826,
+                "lon": 28.053194678696286
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.5 km"
+        },
+        {
+            "listing_id": "PP-269569",
+            "heading": "Stunning 4 BR House - Rosebank",
+            "asking_price": "R 7160000",
+            "location_name": "28 West Street, Rosebank",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "229 sqm",
+            "time_on_market": "4 days",
+            "geo": {
+                "lat": -26.135122030499797,
+                "lon": 28.040954720423656
+            },
+            "school_rating_index": 7,
+            "school_dist": "0.7 km"
+        },
+        {
+            "listing_id": "PP-122837",
+            "heading": "Stunning 2 BR Apartment - Rosebank",
+            "asking_price": "R 2100000",
+            "location_name": "70 Campground Road, Rosebank",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "67 Square Meters",
+            "time_on_market": "8 days",
+            "geo": {
+                "lat": -26.143706823206557,
+                "lon": 28.04141731873948
+            },
+            "school_rating_index": 8,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-929966",
+            "heading": "Stunning 3 BR Apartment - Rosebank",
+            "asking_price": "R1930k",
+            "location_name": "161 Beach Road, Rosebank",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "57 m²",
+            "time_on_market": "16 days",
+            "geo": {
+                "lat": -26.15717466214926,
+                "lon": 28.0333489304124
+            },
+            "school_rating_index": 7,
+            "school_dist": "3.4 km"
+        }
+    ]
+}

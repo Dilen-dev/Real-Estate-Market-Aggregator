@@ -1,0 +1,168 @@
+{
+    "source": "privateproperty",
+    "suburb": "Cape Town CBD",
+    "scraped_at": "2026-06-04T05:15:40.411286",
+    "listings_count": 10,
+    "data": [
+        {
+            "listing_id": "PP-134373",
+            "heading": "Stunning 3 BR Townhouse - Cape Town CBD",
+            "asking_price": "R 3030000",
+            "location_name": "14 Helen Joseph Street, Cape Town CBD",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "146 Square Meters",
+            "time_on_market": "2 days",
+            "geo": {
+                "lat": -33.922055447378135,
+                "lon": 18.423439134095084
+            },
+            "school_rating_index": 8,
+            "school_dist": "2.1 km"
+        },
+        {
+            "listing_id": "PP-369524",
+            "heading": "Stunning 2 BR Townhouse - Cape Town CBD",
+            "asking_price": "R 3690000",
+            "location_name": "176 West Street, Cape Town CBD",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "176 sqm",
+            "time_on_market": "135 days",
+            "geo": {
+                "lat": -33.91475336819842,
+                "lon": 18.417177262567524
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-463011",
+            "heading": "Stunning 4 BR Penthouse - Cape Town CBD",
+            "asking_price": "R 4040000",
+            "location_name": "60 West Street, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "263 sqm",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -33.91511583848027,
+                "lon": 18.431391140678386
+            },
+            "school_rating_index": 7,
+            "school_dist": "1.3 km"
+        },
+        {
+            "listing_id": "PP-904455",
+            "heading": "Stunning 3 BR House - Cape Town CBD",
+            "asking_price": "R 4260000",
+            "location_name": "40 William Nicol Drive, Cape Town CBD",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "172 Square Meters",
+            "time_on_market": "87 days",
+            "geo": {
+                "lat": -33.933527450714514,
+                "lon": 18.414881081245564
+            },
+            "school_rating_index": 4,
+            "school_dist": "1.9 km"
+        },
+        {
+            "listing_id": "PP-764862",
+            "heading": "Stunning 2 BR Apartment - Cape Town CBD",
+            "asking_price": "R1510k",
+            "location_name": "150 Main Road, Cape Town CBD",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "74 sqm",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -33.93551063842788,
+                "lon": 18.412544657974358
+            },
+            "school_rating_index": 6,
+            "school_dist": "0.5 km"
+        },
+        {
+            "listing_id": "PP-432540",
+            "heading": "Stunning 6 BR House - Cape Town CBD",
+            "asking_price": "R 6700000",
+            "location_name": "195 Rivonia Road, Cape Town CBD",
+            "bed_count": "6 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "456 m²",
+            "time_on_market": "125 days",
+            "geo": {
+                "lat": -33.924768265608655,
+                "lon": 18.41874621269017
+            },
+            "school_rating_index": 8,
+            "school_dist": "2.8 km"
+        },
+        {
+            "listing_id": "PP-238856",
+            "heading": "Stunning 4 BR Penthouse - Cape Town CBD",
+            "asking_price": "R4180k",
+            "location_name": "7 Rivonia Road, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "198 sqm",
+            "time_on_market": "8 days",
+            "geo": {
+                "lat": -33.928621973752776,
+                "lon": 18.418003868209016
+            },
+            "school_rating_index": 5,
+            "school_dist": "4.4 km"
+        },
+        {
+            "listing_id": "PP-310760",
+            "heading": "Stunning 4 BR Penthouse - Cape Town CBD",
+            "asking_price": "R 5350000",
+            "location_name": "211 Beach Road, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "282 m²",
+            "time_on_market": "33 days",
+            "geo": {
+                "lat": -33.9306980847508,
+                "lon": 18.425751742755015
+            },
+            "school_rating_index": 6,
+            "school_dist": "3.8 km"
+        },
+        {
+            "listing_id": "PP-142600",
+            "heading": "Stunning 3 BR Townhouse - Cape Town CBD",
+            "asking_price": "R 5160000",
+            "location_name": "10 Helen Joseph Street, Cape Town CBD",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "206 Square Meters",
+            "time_on_market": "44 days",
+            "geo": {
+                "lat": -33.92553098117798,
+                "lon": 18.42386456018677
+            },
+            "school_rating_index": 4,
+            "school_dist": "1.0 km"
+        },
+        {
+            "listing_id": "PP-754955",
+            "heading": "Stunning 3 BR Cluster House - Cape Town CBD",
+            "asking_price": "R 2150000",
+            "location_name": "134 West Street, Cape Town CBD",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "124 m²",
+            "time_on_market": "126 days",
+            "geo": {
+                "lat": -33.932034442967854,
+                "lon": 18.432403460095458
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.4 km"
+        }
+    ]
+}

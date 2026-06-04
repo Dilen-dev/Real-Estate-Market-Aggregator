@@ -1,0 +1,296 @@
+{
+    "source": "privateproperty",
+    "suburb": "Green Point",
+    "scraped_at": "2026-06-04T05:15:40.419569",
+    "listings_count": 18,
+    "data": [
+        {
+            "listing_id": "PP-560115",
+            "heading": "Stunning 3 BR Apartment - Green Point",
+            "asking_price": "R 3030000",
+            "location_name": "170 Beach Road, Green Point",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "106 m²",
+            "time_on_market": "11 days",
+            "geo": {
+                "lat": -33.910672886885784,
+                "lon": 18.39635526751349
+            },
+            "school_rating_index": 8,
+            "school_dist": "0.7 km"
+        },
+        {
+            "listing_id": "PP-468166",
+            "heading": "Stunning 1 BR Apartment - Green Point",
+            "asking_price": "R3280k",
+            "location_name": "33 Helen Joseph Street, Green Point",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "106 Square Meters",
+            "time_on_market": "89 days",
+            "geo": {
+                "lat": -33.9164214518161,
+                "lon": 18.415253586434304
+            },
+            "school_rating_index": 6,
+            "school_dist": "1.0 km"
+        },
+        {
+            "listing_id": "PP-116958",
+            "heading": "Stunning 4 BR Penthouse - Green Point",
+            "asking_price": "R 6920000",
+            "location_name": "196 Rivonia Road, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "301 Square Meters",
+            "time_on_market": "110 days",
+            "geo": {
+                "lat": -33.91351813242499,
+                "lon": 18.413929041563367
+            },
+            "school_rating_index": 7,
+            "school_dist": "1.1 km"
+        },
+        {
+            "listing_id": "PP-571732",
+            "heading": "Stunning 3 BR Apartment - Green Point",
+            "asking_price": "R 1920000",
+            "location_name": "137 Main Road, Green Point",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "59 Square Meters",
+            "time_on_market": "7 days",
+            "geo": {
+                "lat": -33.91246607927035,
+                "lon": 18.40624364957942
+            },
+            "school_rating_index": 6,
+            "school_dist": "1.9 km"
+        },
+        {
+            "listing_id": "PP-967698",
+            "heading": "Stunning 1 BR Apartment - Green Point",
+            "asking_price": "R2780k",
+            "location_name": "227 Campground Road, Green Point",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "86 sqm",
+            "time_on_market": "137 days",
+            "geo": {
+                "lat": -33.91488651008275,
+                "lon": 18.40867436726285
+            },
+            "school_rating_index": 6,
+            "school_dist": "0.2 km"
+        },
+        {
+            "listing_id": "PP-979897",
+            "heading": "Stunning 1 BR Apartment - Green Point",
+            "asking_price": "R 2140000",
+            "location_name": "151 Beach Road, Green Point",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "101 Square Meters",
+            "time_on_market": "82 days",
+            "geo": {
+                "lat": -33.9087795492388,
+                "lon": 18.401011763044433
+            },
+            "school_rating_index": 9,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-576306",
+            "heading": "Stunning 4 BR House - Green Point",
+            "asking_price": "R 14460000",
+            "location_name": "128 Grayston Drive, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "553 m²",
+            "time_on_market": "49 days",
+            "geo": {
+                "lat": -33.90208289044366,
+                "lon": 18.405848466659645
+            },
+            "school_rating_index": 5,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-447887",
+            "heading": "Stunning 2 BR Townhouse - Green Point",
+            "asking_price": "R 4480000",
+            "location_name": "155 Grayston Drive, Green Point",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "129 sqm",
+            "time_on_market": "71 days",
+            "geo": {
+                "lat": -33.91460861997148,
+                "lon": 18.410807026710753
+            },
+            "school_rating_index": 5,
+            "school_dist": "0.3 km"
+        },
+        {
+            "listing_id": "PP-677243",
+            "heading": "Stunning 5 BR Penthouse - Green Point",
+            "asking_price": "R 10060000",
+            "location_name": "6 Main Road, Green Point",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "327 sqm",
+            "time_on_market": "146 days",
+            "geo": {
+                "lat": -33.90937834399311,
+                "lon": 18.407069573410645
+            },
+            "school_rating_index": 5,
+            "school_dist": "1.2 km"
+        },
+        {
+            "listing_id": "PP-449223",
+            "heading": "Stunning 2 BR Apartment - Green Point",
+            "asking_price": "R 1950000",
+            "location_name": "1 Rivonia Road, Green Point",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "80 Square Meters",
+            "time_on_market": "36 days",
+            "geo": {
+                "lat": -33.900936823306516,
+                "lon": 18.402040512790702
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-567863",
+            "heading": "Stunning 3 BR Penthouse - Green Point",
+            "asking_price": "R 6910000",
+            "location_name": "28 Somerset Road, Green Point",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "273 sqm",
+            "time_on_market": "74 days",
+            "geo": {
+                "lat": -33.90462940327373,
+                "lon": 18.408362976603158
+            },
+            "school_rating_index": 7,
+            "school_dist": "3.1 km"
+        },
+        {
+            "listing_id": "PP-946334",
+            "heading": "Stunning 1 BR Apartment - Green Point",
+            "asking_price": "R 2340000",
+            "location_name": "60 William Nicol Drive, Green Point",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "67 sqm",
+            "time_on_market": "24 days",
+            "geo": {
+                "lat": -33.91721525294463,
+                "lon": 18.401038177555396
+            },
+            "school_rating_index": 7,
+            "school_dist": "3.3 km"
+        },
+        {
+            "listing_id": "PP-197772",
+            "heading": "Stunning 4 BR House - Green Point",
+            "asking_price": "R 11510000",
+            "location_name": "5 Rivonia Road, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "337 m²",
+            "time_on_market": "3 days",
+            "geo": {
+                "lat": -33.90554680957891,
+                "lon": 18.409663588158192
+            },
+            "school_rating_index": 7,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-523574",
+            "heading": "Stunning 4 BR Cluster House - Green Point",
+            "asking_price": "R4270k",
+            "location_name": "227 Somerset Road, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "211 sqm",
+            "time_on_market": "13 days",
+            "geo": {
+                "lat": -33.91714267577939,
+                "lon": 18.39482588700534
+            },
+            "school_rating_index": 4,
+            "school_dist": "1.1 km"
+        },
+        {
+            "listing_id": "PP-759684",
+            "heading": "Stunning 4 BR Cluster House - Green Point",
+            "asking_price": "R 2660000",
+            "location_name": "233 Helen Joseph Street, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "120 sqm",
+            "time_on_market": "40 days",
+            "geo": {
+                "lat": -33.914686501163956,
+                "lon": 18.400275097561135
+            },
+            "school_rating_index": 9,
+            "school_dist": "1.3 km"
+        },
+        {
+            "listing_id": "PP-937541",
+            "heading": "Stunning 4 BR Cluster House - Green Point",
+            "asking_price": "R 3110000",
+            "location_name": "76 Campground Road, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "119 Square Meters",
+            "time_on_market": "28 days",
+            "geo": {
+                "lat": -33.9077742108408,
+                "lon": 18.413269857107373
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-277260",
+            "heading": "Stunning 4 BR Cluster House - Green Point",
+            "asking_price": "R 3600000",
+            "location_name": "215 Beach Road, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "110 Square Meters",
+            "time_on_market": "7 days",
+            "geo": {
+                "lat": -33.8949331899299,
+                "lon": 18.414113967891222
+            },
+            "school_rating_index": 4,
+            "school_dist": "2.3 km"
+        },
+        {
+            "listing_id": "PP-910540",
+            "heading": "Stunning 4 BR Cluster House - Green Point",
+            "asking_price": "R 5300000",
+            "location_name": "179 Grayston Drive, Green Point",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "200 sqm",
+            "time_on_market": "1 days",
+            "geo": {
+                "lat": -33.91754531509947,
+                "lon": 18.399521055159788
+            },
+            "school_rating_index": 6,
+            "school_dist": "4.2 km"
+        }
+    ]
+}
