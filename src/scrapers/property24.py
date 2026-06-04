@@ -19,11 +19,8 @@ class Property24Scraper(BaseScraper):
             print(f"[Property24] Mock Mode enabled. Skipping network request for {suburb_name}.")
             return []
             
-        # Standard Property24 URL structure (approximate)
-        # e.g., https://www.property24.com/for-sale/sandton/johannesburg/gauteng/
-        formatted_suburb = suburb_name.lower().replace(" ", "-")
-        formatted_city = city.lower().replace(" ", "-")
-        url = f"https://www.property24.com/for-sale/{formatted_suburb}/{formatted_city}"
+        # Target specific route mapped in config
+        url = f"https://www.property24.com{suburb_info['p24_path']}"
         
         listings = []
         
@@ -34,11 +31,16 @@ class Property24Scraper(BaseScraper):
             with sync_playwright() as p:
                 print(f"[Property24] Launching headless browser to scrape: {url}")
                 # Launch browser with stealth-like parameters
-                browser = p.chromium.launch(headless=True)
+                browser = p.chromium.launch(
+                    headless=True,
+                    args=["--disable-blink-features=AutomationControlled"]
+                )
                 
                 context = browser.new_context(
                     user_agent=self.get_random_user_agent(),
-                    viewport={"width": 1280, "height": 800}
+                    viewport={"width": 1280, "height": 800},
+                    locale="en-ZA",
+                    timezone_id="Africa/Johannesburg"
                 )
                 
                 page = context.new_page()
@@ -47,6 +49,8 @@ class Property24Scraper(BaseScraper):
                 
                 # Navigate to the page
                 response = page.goto(url)
+                print(f"[Property24] Mapped URL: {url}")
+                print(f"[Property24] Status code: {response.status}, Page Title: '{page.title()}'")
                 
                 if response.status != 200:
                     print(f"[Property24] Received status code {response.status} from portal. Cloudflare block suspected.")

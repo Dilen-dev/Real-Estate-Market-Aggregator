@@ -19,10 +19,8 @@ class PrivatePropertyScraper(BaseScraper):
             print(f"[PrivateProperty] Mock Mode enabled. Skipping network request for {suburb_name}.")
             return []
             
-        # Private Property search layout structure (approximate)
-        # e.g., https://www.privateproperty.co.za/for-sale/gauteng/sandton/sandton/
-        formatted_suburb = suburb_name.lower().replace(" ", "-")
-        url = f"https://www.privateproperty.co.za/for-sale/{formatted_suburb}"
+        # Target specific route mapped in config
+        url = f"https://www.privateproperty.co.za{suburb_info['pp_path']}"
         
         listings = []
         
@@ -31,11 +29,16 @@ class PrivatePropertyScraper(BaseScraper):
             
             with sync_playwright() as p:
                 print(f"[PrivateProperty] Launching headless browser to scrape: {url}")
-                browser = p.chromium.launch(headless=True)
+                browser = p.chromium.launch(
+                    headless=True,
+                    args=["--disable-blink-features=AutomationControlled"]
+                )
                 
                 context = browser.new_context(
                     user_agent=self.get_random_user_agent(),
-                    viewport={"width": 1280, "height": 800}
+                    viewport={"width": 1280, "height": 800},
+                    locale="en-ZA",
+                    timezone_id="Africa/Johannesburg"
                 )
                 
                 page = context.new_page()
@@ -43,6 +46,8 @@ class PrivatePropertyScraper(BaseScraper):
                 
                 # Navigate
                 response = page.goto(url)
+                print(f"[PrivateProperty] Mapped URL: {url}")
+                print(f"[PrivateProperty] Status code: {response.status}, Page Title: '{page.title()}'")
                 
                 if response.status != 200:
                     print(f"[PrivateProperty] Received status code {response.status} from portal. Cloudflare blocking suspected.")

@@ -21,6 +21,7 @@ def run_pipeline(force_mock=False, force_scrape=False):
         use_mock = False
         
     print(f"[Orchestration] Phase 1: Ingestion Mode = {'MOCK DATA' if use_mock else 'LIVE SCRAPING'}")
+    config.USE_MOCK_DATA = use_mock
     
     if use_mock:
         # Clear existing bronze folder to avoid stacking old mock files
