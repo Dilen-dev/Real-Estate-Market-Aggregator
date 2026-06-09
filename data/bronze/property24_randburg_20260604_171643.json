@@ -1,0 +1,206 @@
+{
+    "source": "property24",
+    "suburb": "Randburg",
+    "scraped_at": "2026-06-04T17:16:43.019619",
+    "listings_count": 11,
+    "data": [
+        {
+            "id": "p24-887501723",
+            "title": "5 Bed Penthouse in Randburg",
+            "price_raw": "R 3 500 000",
+            "address_raw": "174 West Street, Randburg, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 377 m²"
+            ],
+            "days_listed": "48 days ago",
+            "latitude": -26.085379334733553,
+            "longitude": 27.982016937257477,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 1.2
+            }
+        },
+        {
+            "id": "p24-614013156",
+            "title": "3 Bed Cluster House in Randburg",
+            "price_raw": "R 3 330 000",
+            "address_raw": "230 Campground Road, Randburg, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 320 m²"
+            ],
+            "days_listed": "83 days ago",
+            "latitude": -26.103497040186017,
+            "longitude": 27.980183533560474,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 4.2
+            }
+        },
+        {
+            "id": "p24-184274230",
+            "title": "3 Bed Penthouse in Randburg",
+            "price_raw": "R 4 310 000",
+            "address_raw": "54 Rivonia Road, Randburg, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 283 m²"
+            ],
+            "days_listed": "Today",
+            "latitude": -26.09534854540562,
+            "longitude": 27.971379407688243,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.7
+            }
+        },
+        {
+            "id": "p24-658785633",
+            "title": "3 Bed Penthouse in Randburg",
+            "price_raw": "R 4 410 000",
+            "address_raw": "45 Campground Road, Randburg, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 327 m²"
+            ],
+            "days_listed": "44 days ago",
+            "latitude": -26.102447235051198,
+            "longitude": 27.96427055808477,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 4.4
+            }
+        },
+        {
+            "id": "p24-833049006",
+            "title": "5 Bed House in Randburg",
+            "price_raw": "R 3 420 000",
+            "address_raw": "84 Beach Road, Randburg, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 375 m²"
+            ],
+            "days_listed": "48 days ago",
+            "latitude": -26.083777254302152,
+            "longitude": 27.980956110021584,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 4.3
+            }
+        },
+        {
+            "id": "p24-196366576",
+            "title": "3 Bed Cluster House in Randburg",
+            "price_raw": "R 1 550 000",
+            "address_raw": "127 Beach Road, Randburg, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 143 m²"
+            ],
+            "days_listed": "53 days ago",
+            "latitude": -26.09147938936145,
+            "longitude": 27.967054713328803,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 4.0
+            }
+        },
+        {
+            "id": "p24-286183154",
+            "title": "5 Bed House in Randburg",
+            "price_raw": "R 2 650 000",
+            "address_raw": "213 Main Road, Randburg, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 278 m²"
+            ],
+            "days_listed": "30 days ago",
+            "latitude": -26.08648169595898,
+            "longitude": 27.977445709208688,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 4.4
+            }
+        },
+        {
+            "id": "p24-356330771",
+            "title": "2 Bed Apartment in Randburg",
+            "price_raw": "R 1 110 000",
+            "address_raw": "176 Jan Smuts Avenue, Randburg, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 195 m²"
+            ],
+            "days_listed": "76 days ago",
+            "latitude": -26.08588893420047,
+            "longitude": 27.982365794862947,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 0.4
+            }
+        },
+        {
+            "id": "p24-264462351",
+            "title": "3 Bed Penthouse in Randburg",
+            "price_raw": "R 2 930 000",
+            "address_raw": "165 Main Road, Randburg, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 257 m²"
+            ],
+            "days_listed": "Today",
+            "latitude": -26.097094710866266,
+            "longitude": 27.964878912344503,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 4.4
+            }
+        },
+        {
+            "id": "p24-361739272",
+            "title": "4 Bed Townhouse in Randburg",
+            "price_raw": "R 1 570 000",
+            "address_raw": "84 Campground Road, Randburg, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 230 m²"
+            ],
+            "days_listed": "121 days ago",
+            "latitude": -26.102176814783583,
+            "longitude": 27.978519681883085,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 4.2
+            }
+        },
+        {
+            "id": "p24-263331422",
+            "title": "4 Bed Penthouse in Randburg",
+            "price_raw": "R 5 160 000",
+            "address_raw": "123 Rivonia Road, Randburg, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 488 m²"
+            ],
+            "days_listed": "20 days ago",
+            "latitude": -26.084285102589167,
+            "longitude": 27.9736532182615,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 3.7
+            }
+        }
+    ]
+}

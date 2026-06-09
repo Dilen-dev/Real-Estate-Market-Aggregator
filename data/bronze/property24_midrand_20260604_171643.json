@@ -1,0 +1,278 @@
+{
+    "source": "property24",
+    "suburb": "Midrand",
+    "scraped_at": "2026-06-04T17:16:43.026959",
+    "listings_count": 15,
+    "data": [
+        {
+            "id": "p24-220403602",
+            "title": "3 Bed Cluster House in Midrand",
+            "price_raw": "R 1 620 000",
+            "address_raw": "148 Grayston Drive, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 115 m²"
+            ],
+            "days_listed": "6 days ago",
+            "latitude": -26.00025753810694,
+            "longitude": 28.126079076542805,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 4.1
+            }
+        },
+        {
+            "id": "p24-409079211",
+            "title": "6 Bed House in Midrand",
+            "price_raw": "R 2 550 000",
+            "address_raw": "145 Rivonia Road, Midrand, Johannesburg",
+            "features": [
+                "6 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 187 m²"
+            ],
+            "days_listed": "10 days ago",
+            "latitude": -25.995820292754896,
+            "longitude": 28.12090236095529,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 3.6
+            }
+        },
+        {
+            "id": "p24-181137693",
+            "title": "3 Bed Penthouse in Midrand",
+            "price_raw": "R 2 080 000",
+            "address_raw": "3 Jan Smuts Avenue, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 198 m²"
+            ],
+            "days_listed": "98 days ago",
+            "latitude": -25.991602957022657,
+            "longitude": 28.130881782743508,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 2.2
+            }
+        },
+        {
+            "id": "p24-681457361",
+            "title": "3 Bed Townhouse in Midrand",
+            "price_raw": "R 2 900 000",
+            "address_raw": "61 Main Road, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 220 m²"
+            ],
+            "days_listed": "83 days ago",
+            "latitude": -25.991021992833264,
+            "longitude": 28.13340532019054,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.9
+            }
+        },
+        {
+            "id": "p24-833027554",
+            "title": "4 Bed Townhouse in Midrand",
+            "price_raw": "R 2 630 000",
+            "address_raw": "20 Jan Smuts Avenue, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 175 m²"
+            ],
+            "days_listed": "127 days ago",
+            "latitude": -25.995891064736686,
+            "longitude": 28.135054702814923,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.2
+            }
+        },
+        {
+            "id": "p24-418882845",
+            "title": "3 Bed Townhouse in Midrand",
+            "price_raw": "R 3 130 000",
+            "address_raw": "71 Liesbeek Parkway, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 298 m²"
+            ],
+            "days_listed": "124 days ago",
+            "latitude": -26.00499747149933,
+            "longitude": 28.128383461393625,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 0.5
+            }
+        },
+        {
+            "id": "p24-346955685",
+            "title": "3 Bed House in Midrand",
+            "price_raw": "R 7 590 000",
+            "address_raw": "77 Rivonia Road, Midrand, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 625 m²"
+            ],
+            "days_listed": "25 days ago",
+            "latitude": -26.007893689596493,
+            "longitude": 28.133203487794912,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 0.6
+            }
+        },
+        {
+            "id": "p24-376584298",
+            "title": "4 Bed House in Midrand",
+            "price_raw": "R 6 860 000",
+            "address_raw": "234 Helen Joseph Street, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 530 m²"
+            ],
+            "days_listed": "26 days ago",
+            "latitude": -26.005251563048134,
+            "longitude": 28.131382143373877,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 3.6
+            }
+        },
+        {
+            "id": "p24-541775641",
+            "title": "4 Bed Cluster House in Midrand",
+            "price_raw": "R 1 990 000",
+            "address_raw": "104 Main Road, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 176 m²"
+            ],
+            "days_listed": "88 days ago",
+            "latitude": -25.99591302892051,
+            "longitude": 28.128243175747347,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 1.7
+            }
+        },
+        {
+            "id": "p24-412019443",
+            "title": "5 Bed Penthouse in Midrand",
+            "price_raw": "R 4 430 000",
+            "address_raw": "83 Rivonia Road, Midrand, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 425 m²"
+            ],
+            "days_listed": "72 days ago",
+            "latitude": -26.00275129751673,
+            "longitude": 28.12532186162479,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 0.5
+            }
+        },
+        {
+            "id": "p24-231711774",
+            "title": "4 Bed Cluster House in Midrand",
+            "price_raw": "R 1 200 000",
+            "address_raw": "244 Campground Road, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 225 m²"
+            ],
+            "days_listed": "43 days ago",
+            "latitude": -25.99136011672191,
+            "longitude": 28.133301517465807,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 4.3
+            }
+        },
+        {
+            "id": "p24-305656802",
+            "title": "4 Bed House in Midrand",
+            "price_raw": "R 3 460 000",
+            "address_raw": "210 Liesbeek Parkway, Midrand, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "5 Bathrooms",
+                "Erf Size 361 m²"
+            ],
+            "days_listed": "38 days ago",
+            "latitude": -25.999842621212785,
+            "longitude": 28.11913803630065,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 3.0
+            }
+        },
+        {
+            "id": "p24-651779385",
+            "title": "1 Bed Apartment in Midrand",
+            "price_raw": "R 960 000",
+            "address_raw": "181 Jan Smuts Avenue, Midrand, Johannesburg",
+            "features": [
+                "1 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 94 m²"
+            ],
+            "days_listed": "6 days ago",
+            "latitude": -25.994197211080454,
+            "longitude": 28.136542654858765,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.5
+            }
+        },
+        {
+            "id": "p24-757800110",
+            "title": "1 Bed Apartment in Midrand",
+            "price_raw": "R 810 000",
+            "address_raw": "8 Somerset Road, Midrand, Johannesburg",
+            "features": [
+                "1 Bedrooms",
+                "1 Bathrooms",
+                "Erf Size 179 m²"
+            ],
+            "days_listed": "5 days ago",
+            "latitude": -25.995727352539333,
+            "longitude": 28.116662659115992,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 2.4
+            }
+        },
+        {
+            "id": "p24-987517650",
+            "title": "5 Bed Penthouse in Midrand",
+            "price_raw": "R 2 800 000",
+            "address_raw": "24 Campground Road, Midrand, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 365 m²"
+            ],
+            "days_listed": "5 days ago",
+            "latitude": -25.996255868523235,
+            "longitude": 28.11964622681554,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 3.8
+            }
+        }
+    ]
+}

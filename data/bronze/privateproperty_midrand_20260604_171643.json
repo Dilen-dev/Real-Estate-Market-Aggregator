@@ -1,0 +1,280 @@
+{
+    "source": "privateproperty",
+    "suburb": "Midrand",
+    "scraped_at": "2026-06-04T17:16:43.028471",
+    "listings_count": 17,
+    "data": [
+        {
+            "listing_id": "PP-946018",
+            "heading": "Stunning 3 BR Cluster House - Midrand",
+            "asking_price": "R1620k",
+            "location_name": "148 Grayston Drive, Midrand",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "115 m²",
+            "time_on_market": "6 days",
+            "geo": {
+                "lat": -26.000269755716463,
+                "lon": 28.126037246276834
+            },
+            "school_rating_index": 5,
+            "school_dist": "4.1 km"
+        },
+        {
+            "listing_id": "PP-480082",
+            "heading": "Stunning 2 BR Cluster House - Midrand",
+            "asking_price": "R 2160000",
+            "location_name": "156 William Nicol Drive, Midrand",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "178 Square Meters",
+            "time_on_market": "41 days",
+            "geo": {
+                "lat": -25.987249487447034,
+                "lon": 28.132010715407997
+            },
+            "school_rating_index": 5,
+            "school_dist": "0.5 km"
+        },
+        {
+            "listing_id": "PP-714925",
+            "heading": "Stunning 6 BR House - Midrand",
+            "asking_price": "R 2550000",
+            "location_name": "145 Rivonia Road, Midrand",
+            "bed_count": "6 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "187 Square Meters",
+            "time_on_market": "10 days",
+            "geo": {
+                "lat": -25.995809229322575,
+                "lon": 28.12085276291168
+            },
+            "school_rating_index": 5,
+            "school_dist": "3.6 km"
+        },
+        {
+            "listing_id": "PP-663243",
+            "heading": "Stunning 1 BR Apartment - Midrand",
+            "asking_price": "R590k",
+            "location_name": "193 Campground Road, Midrand",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "57 Square Meters",
+            "time_on_market": "128 days",
+            "geo": {
+                "lat": -26.005028133708468,
+                "lon": 28.118546816850927
+            },
+            "school_rating_index": 7,
+            "school_dist": "2.1 km"
+        },
+        {
+            "listing_id": "PP-742322",
+            "heading": "Stunning 3 BR Townhouse - Midrand",
+            "asking_price": "R 2900000",
+            "location_name": "61 Main Road, Midrand",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "220 m²",
+            "time_on_market": "83 days",
+            "geo": {
+                "lat": -25.99105794701873,
+                "lon": 28.13336267212155
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.9 km"
+        },
+        {
+            "listing_id": "PP-937583",
+            "heading": "Stunning 3 BR Townhouse - Midrand",
+            "asking_price": "R 3130000",
+            "location_name": "71 Liesbeek Parkway, Midrand",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "198 m²",
+            "time_on_market": "124 days",
+            "geo": {
+                "lat": -26.004990473715246,
+                "lon": 28.128336087604353
+            },
+            "school_rating_index": 5,
+            "school_dist": "0.5 km"
+        },
+        {
+            "listing_id": "PP-531300",
+            "heading": "Stunning 4 BR Cluster House - Midrand",
+            "asking_price": "R 2090000",
+            "location_name": "93 William Nicol Drive, Midrand",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "218 Square Meters",
+            "time_on_market": "7 days",
+            "geo": {
+                "lat": -26.008619195198502,
+                "lon": 28.119777034614394
+            },
+            "school_rating_index": 5,
+            "school_dist": "1.6 km"
+        },
+        {
+            "listing_id": "PP-166406",
+            "heading": "Stunning 4 BR Cluster House - Midrand",
+            "asking_price": "R 1990000",
+            "location_name": "104 Main Road, Midrand",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "176 Square Meters",
+            "time_on_market": "88 days",
+            "geo": {
+                "lat": -25.995863966288237,
+                "lon": 28.128282564070766
+            },
+            "school_rating_index": 6,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-899796",
+            "heading": "Stunning 5 BR Penthouse - Midrand",
+            "asking_price": "R 4430000",
+            "location_name": "83 Rivonia Road, Midrand",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "325 m²",
+            "time_on_market": "72 days",
+            "geo": {
+                "lat": -26.002778864268034,
+                "lon": 28.125311793352715
+            },
+            "school_rating_index": 9,
+            "school_dist": "0.5 km"
+        },
+        {
+            "listing_id": "PP-736279",
+            "heading": "Stunning 4 BR Townhouse - Midrand",
+            "asking_price": "R 2030000",
+            "location_name": "156 Rivonia Road, Midrand",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "148 m²",
+            "time_on_market": "36 days",
+            "geo": {
+                "lat": -26.002359907573428,
+                "lon": 28.119625828971415
+            },
+            "school_rating_index": 5,
+            "school_dist": "4.4 km"
+        },
+        {
+            "listing_id": "PP-749747",
+            "heading": "Stunning 2 BR Townhouse - Midrand",
+            "asking_price": "R 1250000",
+            "location_name": "182 Helen Joseph Street, Midrand",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "104 m²",
+            "time_on_market": "9 days",
+            "geo": {
+                "lat": -26.006830762028397,
+                "lon": 28.11708725256378
+            },
+            "school_rating_index": 4,
+            "school_dist": "2.3 km"
+        },
+        {
+            "listing_id": "PP-349838",
+            "heading": "Stunning 2 BR Apartment - Midrand",
+            "asking_price": "R870k",
+            "location_name": "157 Main Road, Midrand",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "89 Square Meters",
+            "time_on_market": "8 days",
+            "geo": {
+                "lat": -26.00672176378219,
+                "lon": 28.128991447149236
+            },
+            "school_rating_index": 8,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-915308",
+            "heading": "Stunning 3 BR Cluster House - Midrand",
+            "asking_price": "R 1530000",
+            "location_name": "110 West Street, Midrand",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "100 Square Meters",
+            "time_on_market": "24 days",
+            "geo": {
+                "lat": -25.99611717933898,
+                "lon": 28.129887882131335
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-515473",
+            "heading": "Stunning 4 BR House - Midrand",
+            "asking_price": "R 3460000",
+            "location_name": "210 Liesbeek Parkway, Midrand",
+            "bed_count": "4 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "261 sqm",
+            "time_on_market": "38 days",
+            "geo": {
+                "lat": -25.999854583907542,
+                "lon": 28.119158977359586
+            },
+            "school_rating_index": 4,
+            "school_dist": "3.0 km"
+        },
+        {
+            "listing_id": "PP-144078",
+            "heading": "Stunning 1 BR Apartment - Midrand",
+            "asking_price": "R 960000",
+            "location_name": "181 Jan Smuts Avenue, Midrand",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "94 sqm",
+            "time_on_market": "6 days",
+            "geo": {
+                "lat": -25.994160025160195,
+                "lon": 28.136557907691653
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.5 km"
+        },
+        {
+            "listing_id": "PP-538000",
+            "heading": "Stunning 1 BR Apartment - Midrand",
+            "asking_price": "R810k",
+            "location_name": "8 Somerset Road, Midrand",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "79 m²",
+            "time_on_market": "5 days",
+            "geo": {
+                "lat": -25.99572261216562,
+                "lon": 28.116629290199988
+            },
+            "school_rating_index": 5,
+            "school_dist": "2.4 km"
+        },
+        {
+            "listing_id": "PP-655455",
+            "heading": "Stunning 4 BR Townhouse - Midrand",
+            "asking_price": "R 2390000",
+            "location_name": "90 Helen Joseph Street, Midrand",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "200 m²",
+            "time_on_market": "58 days",
+            "geo": {
+                "lat": -25.994803982078338,
+                "lon": 28.118565139793333
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.4 km"
+        }
+    ]
+}

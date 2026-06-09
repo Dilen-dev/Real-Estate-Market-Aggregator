@@ -1,0 +1,200 @@
+{
+    "source": "privateproperty",
+    "suburb": "Sandton",
+    "scraped_at": "2026-06-04T17:16:43.018605",
+    "listings_count": 12,
+    "data": [
+        {
+            "listing_id": "PP-177566",
+            "heading": "Stunning 5 BR Penthouse - Sandton",
+            "asking_price": "R 9270000",
+            "location_name": "18 Liesbeek Parkway, Sandton",
+            "bed_count": "5 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "376 Square Meters",
+            "time_on_market": "2 days",
+            "geo": {
+                "lat": -26.11738706401917,
+                "lon": 28.05313869291902
+            },
+            "school_rating_index": 10,
+            "school_dist": "0.4 km"
+        },
+        {
+            "listing_id": "PP-276201",
+            "heading": "Stunning 4 BR House - Sandton",
+            "asking_price": "R 8720000",
+            "location_name": "171 Campground Road, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "351 Square Meters",
+            "time_on_market": "75 days",
+            "geo": {
+                "lat": -26.097035727056987,
+                "lon": 28.068327037107935
+            },
+            "school_rating_index": 8,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-964500",
+            "heading": "Stunning 6 BR House - Sandton",
+            "asking_price": "R 6570000",
+            "location_name": "66 West Street, Sandton",
+            "bed_count": "6 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "280 Square Meters",
+            "time_on_market": "5 days",
+            "geo": {
+                "lat": -26.103509628882684,
+                "lon": 28.0634372770417
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.9 km"
+        },
+        {
+            "listing_id": "PP-197105",
+            "heading": "Stunning 2 BR Townhouse - Sandton",
+            "asking_price": "R 4830000",
+            "location_name": "121 William Nicol Drive, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "213 m²",
+            "time_on_market": "52 days",
+            "geo": {
+                "lat": -26.098573179133197,
+                "lon": 28.068143922403934
+            },
+            "school_rating_index": 8,
+            "school_dist": "2.0 km"
+        },
+        {
+            "listing_id": "PP-582249",
+            "heading": "Stunning 2 BR Cluster House - Sandton",
+            "asking_price": "R2610k",
+            "location_name": "187 Somerset Road, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "111 Square Meters",
+            "time_on_market": "8 days",
+            "geo": {
+                "lat": -26.111300618510707,
+                "lon": 28.06716067276426
+            },
+            "school_rating_index": 10,
+            "school_dist": "3.7 km"
+        },
+        {
+            "listing_id": "PP-277795",
+            "heading": "Stunning 4 BR House - Sandton",
+            "asking_price": "R 5210000",
+            "location_name": "6 West Street, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "175 sqm",
+            "time_on_market": "52 days",
+            "geo": {
+                "lat": -26.115092417484643,
+                "lon": 28.04652456312039
+            },
+            "school_rating_index": 9,
+            "school_dist": "2.5 km"
+        },
+        {
+            "listing_id": "PP-812926",
+            "heading": "Stunning 4 BR Penthouse - Sandton",
+            "asking_price": "R 8800000",
+            "location_name": "248 Somerset Road, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "348 Square Meters",
+            "time_on_market": "2 days",
+            "geo": {
+                "lat": -26.10882810654839,
+                "lon": 28.06275193867618
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.0 km"
+        },
+        {
+            "listing_id": "PP-556448",
+            "heading": "Stunning 4 BR Penthouse - Sandton",
+            "asking_price": "R 12480000",
+            "location_name": "80 Grayston Drive, Sandton",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "384 sqm",
+            "time_on_market": "2 days",
+            "geo": {
+                "lat": -26.096608081856225,
+                "lon": 28.06224355552706
+            },
+            "school_rating_index": 10,
+            "school_dist": "0.6 km"
+        },
+        {
+            "listing_id": "PP-272942",
+            "heading": "Stunning 1 BR Apartment - Sandton",
+            "asking_price": "R 1090000",
+            "location_name": "68 Jan Smuts Avenue, Sandton",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "50 m²",
+            "time_on_market": "135 days",
+            "geo": {
+                "lat": -26.11293762276909,
+                "lon": 28.06058288145163
+            },
+            "school_rating_index": 9,
+            "school_dist": "4.2 km"
+        },
+        {
+            "listing_id": "PP-542313",
+            "heading": "Stunning 3 BR Townhouse - Sandton",
+            "asking_price": "R 4480000",
+            "location_name": "218 Beach Road, Sandton",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "177 sqm",
+            "time_on_market": "118 days",
+            "geo": {
+                "lat": -26.101741849978968,
+                "lon": 28.051090826617102
+            },
+            "school_rating_index": 10,
+            "school_dist": "1.6 km"
+        },
+        {
+            "listing_id": "PP-879643",
+            "heading": "Stunning 3 BR House - Sandton",
+            "asking_price": "R 11900000",
+            "location_name": "133 William Nicol Drive, Sandton",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "532 Square Meters",
+            "time_on_market": "48 days",
+            "geo": {
+                "lat": -26.11847811097726,
+                "lon": 28.06769972956679
+            },
+            "school_rating_index": 10,
+            "school_dist": "1.0 km"
+        },
+        {
+            "listing_id": "PP-274744",
+            "heading": "Stunning 2 BR Apartment - Sandton",
+            "asking_price": "R 1790000",
+            "location_name": "126 Liesbeek Parkway, Sandton",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "87 m²",
+            "time_on_market": "3 days",
+            "geo": {
+                "lat": -26.108719669523996,
+                "lon": 28.056616353267287
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.8 km"
+        }
+    ]
+}

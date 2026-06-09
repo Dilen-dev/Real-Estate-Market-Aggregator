@@ -1,0 +1,278 @@
+{
+    "source": "property24",
+    "suburb": "Green Point",
+    "scraped_at": "2026-06-04T17:16:43.038507",
+    "listings_count": 15,
+    "data": [
+        {
+            "id": "p24-928215007",
+            "title": "2 Bed Cluster House in Green Point",
+            "price_raw": "R 5 020 000",
+            "address_raw": "45 Rivonia Road, Green Point, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 194 m²"
+            ],
+            "days_listed": "6 days ago",
+            "latitude": -33.90437852106325,
+            "longitude": 18.3972589342281,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 3.6
+            }
+        },
+        {
+            "id": "p24-583171696",
+            "title": "3 Bed Apartment in Green Point",
+            "price_raw": "R 1 570 000",
+            "address_raw": "182 Main Road, Green Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 55 m²"
+            ],
+            "days_listed": "24 days ago",
+            "latitude": -33.9043121131311,
+            "longitude": 18.398394961024525,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 0.5
+            }
+        },
+        {
+            "id": "p24-434533435",
+            "title": "3 Bed Townhouse in Green Point",
+            "price_raw": "R 7 060 000",
+            "address_raw": "17 William Nicol Drive, Green Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 205 m²"
+            ],
+            "days_listed": "136 days ago",
+            "latitude": -33.90635462412039,
+            "longitude": 18.39822783014279,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 1.7
+            }
+        },
+        {
+            "id": "p24-959248592",
+            "title": "3 Bed Apartment in Green Point",
+            "price_raw": "R 1 730 000",
+            "address_raw": "180 Main Road, Green Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 80 m²"
+            ],
+            "days_listed": "4 days ago",
+            "latitude": -33.898547866281675,
+            "longitude": 18.402102441180674,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 4.2
+            }
+        },
+        {
+            "id": "p24-216194385",
+            "title": "5 Bed Penthouse in Green Point",
+            "price_raw": "R 8 840 000",
+            "address_raw": "8 Campground Road, Green Point, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 446 m²"
+            ],
+            "days_listed": "3 days ago",
+            "latitude": -33.91103372351252,
+            "longitude": 18.407137013592717,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 3.2
+            }
+        },
+        {
+            "id": "p24-543842026",
+            "title": "4 Bed Cluster House in Green Point",
+            "price_raw": "R 5 720 000",
+            "address_raw": "91 Jan Smuts Avenue, Green Point, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 307 m²"
+            ],
+            "days_listed": "39 days ago",
+            "latitude": -33.90602491303423,
+            "longitude": 18.414481460950935,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 1.7
+            }
+        },
+        {
+            "id": "p24-563723588",
+            "title": "3 Bed Penthouse in Green Point",
+            "price_raw": "R 7 560 000",
+            "address_raw": "131 Somerset Road, Green Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 360 m²"
+            ],
+            "days_listed": "56 days ago",
+            "latitude": -33.91275860939789,
+            "longitude": 18.400573093048564,
+            "school_info": {
+                "rating": 4,
+                "distance_km": 3.8
+            }
+        },
+        {
+            "id": "p24-354100856",
+            "title": "4 Bed Cluster House in Green Point",
+            "price_raw": "R 6 160 000",
+            "address_raw": "40 Grayston Drive, Green Point, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 318 m²"
+            ],
+            "days_listed": "78 days ago",
+            "latitude": -33.90868678753118,
+            "longitude": 18.39795998132203,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 1.0
+            }
+        },
+        {
+            "id": "p24-631088840",
+            "title": "2 Bed Townhouse in Green Point",
+            "price_raw": "R 2 420 000",
+            "address_raw": "106 Helen Joseph Street, Green Point, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 120 m²"
+            ],
+            "days_listed": "137 days ago",
+            "latitude": -33.906223450316716,
+            "longitude": 18.403198074800493,
+            "school_info": {
+                "rating": 6,
+                "distance_km": 1.4
+            }
+        },
+        {
+            "id": "p24-597794687",
+            "title": "5 Bed Penthouse in Green Point",
+            "price_raw": "R 3 600 000",
+            "address_raw": "151 Somerset Road, Green Point, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 180 m²"
+            ],
+            "days_listed": "41 days ago",
+            "latitude": -33.90716591060942,
+            "longitude": 18.39826321999494,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 3.6
+            }
+        },
+        {
+            "id": "p24-876873225",
+            "title": "2 Bed Apartment in Green Point",
+            "price_raw": "R 3 390 000",
+            "address_raw": "124 Main Road, Green Point, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "1 Bathrooms",
+                "Erf Size 198 m²"
+            ],
+            "days_listed": "51 days ago",
+            "latitude": -33.896391228330025,
+            "longitude": 18.394206621214593,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.1
+            }
+        },
+        {
+            "id": "p24-985820953",
+            "title": "1 Bed Apartment in Green Point",
+            "price_raw": "R 1 630 000",
+            "address_raw": "51 West Street, Green Point, Cape Town",
+            "features": [
+                "1 Bedrooms",
+                "1 Bathrooms",
+                "Erf Size 152 m²"
+            ],
+            "days_listed": "19 days ago",
+            "latitude": -33.908556729038175,
+            "longitude": 18.39627902322668,
+            "school_info": {
+                "rating": 5,
+                "distance_km": 2.5
+            }
+        },
+        {
+            "id": "p24-497659204",
+            "title": "3 Bed Townhouse in Green Point",
+            "price_raw": "R 5 250 000",
+            "address_raw": "111 Somerset Road, Green Point, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 169 m²"
+            ],
+            "days_listed": "Today",
+            "latitude": -33.8952221213762,
+            "longitude": 18.41209265831306,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 2.9
+            }
+        },
+        {
+            "id": "p24-105895759",
+            "title": "4 Bed Townhouse in Green Point",
+            "price_raw": "R 3 190 000",
+            "address_raw": "243 Main Road, Green Point, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 209 m²"
+            ],
+            "days_listed": "52 days ago",
+            "latitude": -33.900161003223914,
+            "longitude": 18.39882913215604,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 0.8
+            }
+        },
+        {
+            "id": "p24-365037860",
+            "title": "4 Bed Penthouse in Green Point",
+            "price_raw": "R 10 660 000",
+            "address_raw": "45 Somerset Road, Green Point, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "4 Bathrooms",
+                "Erf Size 487 m²"
+            ],
+            "days_listed": "58 days ago",
+            "latitude": -33.91462902770234,
+            "longitude": 18.408147341927467,
+            "school_info": {
+                "rating": 7,
+                "distance_km": 3.5
+            }
+        }
+    ]
+}

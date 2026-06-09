@@ -1,0 +1,184 @@
+{
+    "source": "privateproperty",
+    "suburb": "Cape Town CBD",
+    "scraped_at": "2026-06-04T17:16:43.031268",
+    "listings_count": 11,
+    "data": [
+        {
+            "listing_id": "PP-735621",
+            "heading": "Stunning 4 BR Cluster House - Cape Town CBD",
+            "asking_price": "R 2760000",
+            "location_name": "210 Liesbeek Parkway, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "174 sqm",
+            "time_on_market": "84 days",
+            "geo": {
+                "lat": -33.92328205351019,
+                "lon": 18.424151362728566
+            },
+            "school_rating_index": 6,
+            "school_dist": "2.7 km"
+        },
+        {
+            "listing_id": "PP-521126",
+            "heading": "Stunning 6 BR House - Cape Town CBD",
+            "asking_price": "R 5010000",
+            "location_name": "40 Campground Road, Cape Town CBD",
+            "bed_count": "6 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "328 m²",
+            "time_on_market": "145 days",
+            "geo": {
+                "lat": -33.93470192752973,
+                "lon": 18.435136192438616
+            },
+            "school_rating_index": 7,
+            "school_dist": "3.6 km"
+        },
+        {
+            "listing_id": "PP-585162",
+            "heading": "Stunning 4 BR Penthouse - Cape Town CBD",
+            "asking_price": "R 5260000",
+            "location_name": "195 Somerset Road, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "336 sqm",
+            "time_on_market": "14 days",
+            "geo": {
+                "lat": -33.92244486507635,
+                "lon": 18.429201405420102
+            },
+            "school_rating_index": 6,
+            "school_dist": "3.3 km"
+        },
+        {
+            "listing_id": "PP-731139",
+            "heading": "Stunning 4 BR Penthouse - Cape Town CBD",
+            "asking_price": "R 4970000",
+            "location_name": "156 West Street, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "322 m²",
+            "time_on_market": "6 days",
+            "geo": {
+                "lat": -33.93145200942249,
+                "lon": 18.415504180331656
+            },
+            "school_rating_index": 6,
+            "school_dist": "2.9 km"
+        },
+        {
+            "listing_id": "PP-264717",
+            "heading": "Stunning 2 BR Townhouse - Cape Town CBD",
+            "asking_price": "R 2830000",
+            "location_name": "36 West Street, Cape Town CBD",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "152 sqm",
+            "time_on_market": "59 days",
+            "geo": {
+                "lat": -33.92824140198078,
+                "lon": 18.433431408854542
+            },
+            "school_rating_index": 9,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-660270",
+            "heading": "Stunning 1 BR Apartment - Cape Town CBD",
+            "asking_price": "R 1820000",
+            "location_name": "215 Jan Smuts Avenue, Cape Town CBD",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "76 sqm",
+            "time_on_market": "23 days",
+            "geo": {
+                "lat": -33.93029374374331,
+                "lon": 18.41508372899613
+            },
+            "school_rating_index": 4,
+            "school_dist": "4.1 km"
+        },
+        {
+            "listing_id": "PP-796805",
+            "heading": "Stunning 4 BR House - Cape Town CBD",
+            "asking_price": "R 8750000",
+            "location_name": "248 William Nicol Drive, Cape Town CBD",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "383 m²",
+            "time_on_market": "129 days",
+            "geo": {
+                "lat": -33.92073448202813,
+                "lon": 18.435997889292093
+            },
+            "school_rating_index": 7,
+            "school_dist": "1.0 km"
+        },
+        {
+            "listing_id": "PP-841799",
+            "heading": "Stunning 2 BR Apartment - Cape Town CBD",
+            "asking_price": "R 1950000",
+            "location_name": "154 Main Road, Cape Town CBD",
+            "bed_count": "2 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "106 m²",
+            "time_on_market": "75 days",
+            "geo": {
+                "lat": -33.926796834369206,
+                "lon": 18.422741696336065
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.7 km"
+        },
+        {
+            "listing_id": "PP-889901",
+            "heading": "Stunning 5 BR Penthouse - Cape Town CBD",
+            "asking_price": "R 4200000",
+            "location_name": "52 Helen Joseph Street, Cape Town CBD",
+            "bed_count": "5 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "266 sqm",
+            "time_on_market": "78 days",
+            "geo": {
+                "lat": -33.92698119027268,
+                "lon": 18.417672306094396
+            },
+            "school_rating_index": 6,
+            "school_dist": "3.6 km"
+        },
+        {
+            "listing_id": "PP-186403",
+            "heading": "Stunning 1 BR Apartment - Cape Town CBD",
+            "asking_price": "R 1720000",
+            "location_name": "146 Jan Smuts Avenue, Cape Town CBD",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "78 sqm",
+            "time_on_market": "62 days",
+            "geo": {
+                "lat": -33.93420438475049,
+                "lon": 18.419883634080715
+            },
+            "school_rating_index": 8,
+            "school_dist": "0.8 km"
+        },
+        {
+            "listing_id": "PP-474379",
+            "heading": "Stunning 5 BR Penthouse - Cape Town CBD",
+            "asking_price": "R 7670000",
+            "location_name": "69 Liesbeek Parkway, Cape Town CBD",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "335 m²",
+            "time_on_market": "7 days",
+            "geo": {
+                "lat": -33.91679334133561,
+                "lon": 18.434371403600938
+            },
+            "school_rating_index": 9,
+            "school_dist": "4.1 km"
+        }
+    ]
+}

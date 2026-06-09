@@ -1,0 +1,152 @@
+{
+    "source": "privateproperty",
+    "suburb": "Randburg",
+    "scraped_at": "2026-06-04T17:16:43.022412",
+    "listings_count": 9,
+    "data": [
+        {
+            "listing_id": "PP-635762",
+            "heading": "Stunning 5 BR Penthouse - Randburg",
+            "asking_price": "R 3500000",
+            "location_name": "174 West Street, Randburg",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "277 m²",
+            "time_on_market": "48 days",
+            "geo": {
+                "lat": -26.085332965088497,
+                "lon": 27.981997395993663
+            },
+            "school_rating_index": 6,
+            "school_dist": "1.2 km"
+        },
+        {
+            "listing_id": "PP-698598",
+            "heading": "Stunning 3 BR Penthouse - Randburg",
+            "asking_price": "R 4310000",
+            "location_name": "54 Rivonia Road, Randburg",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "283 Square Meters",
+            "time_on_market": "1 days",
+            "geo": {
+                "lat": -26.095393212166513,
+                "lon": 27.97139428693081
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-391630",
+            "heading": "Stunning 2 BR Cluster House - Randburg",
+            "asking_price": "R 1680000",
+            "location_name": "115 Main Road, Randburg",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "145 Square Meters",
+            "time_on_market": "8 days",
+            "geo": {
+                "lat": -26.10127146732899,
+                "lon": 27.97744009459198
+            },
+            "school_rating_index": 4,
+            "school_dist": "1.3 km"
+        },
+        {
+            "listing_id": "PP-851941",
+            "heading": "Stunning 6 BR House - Randburg",
+            "asking_price": "R 2430000",
+            "location_name": "176 Somerset Road, Randburg",
+            "bed_count": "6 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "204 m²",
+            "time_on_market": "49 days",
+            "geo": {
+                "lat": -26.101250434190266,
+                "lon": 27.971683211824455
+            },
+            "school_rating_index": 5,
+            "school_dist": "2.2 km"
+        },
+        {
+            "listing_id": "PP-638979",
+            "heading": "Stunning 3 BR Penthouse - Randburg",
+            "asking_price": "R 2850000",
+            "location_name": "55 Jan Smuts Avenue, Randburg",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "243 Square Meters",
+            "time_on_market": "13 days",
+            "geo": {
+                "lat": -26.09054929803605,
+                "lon": 27.97760362687901
+            },
+            "school_rating_index": 4,
+            "school_dist": "3.3 km"
+        },
+        {
+            "listing_id": "PP-678128",
+            "heading": "Stunning 3 BR Cluster House - Randburg",
+            "asking_price": "R 1550000",
+            "location_name": "127 Beach Road, Randburg",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "143 Square Meters",
+            "time_on_market": "53 days",
+            "geo": {
+                "lat": -26.091523089177446,
+                "lon": 27.96703428949084
+            },
+            "school_rating_index": 9,
+            "school_dist": "4.0 km"
+        },
+        {
+            "listing_id": "PP-910627",
+            "heading": "Stunning 1 BR Apartment - Randburg",
+            "asking_price": "R 610000",
+            "location_name": "139 Jan Smuts Avenue, Randburg",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "63 Square Meters",
+            "time_on_market": "8 days",
+            "geo": {
+                "lat": -26.09168717944616,
+                "lon": 27.983235309909578
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.7 km"
+        },
+        {
+            "listing_id": "PP-191057",
+            "heading": "Stunning 3 BR Penthouse - Randburg",
+            "asking_price": "R 2930000",
+            "location_name": "165 Main Road, Randburg",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "257 Square Meters",
+            "time_on_market": "1 days",
+            "geo": {
+                "lat": -26.097140025197234,
+                "lon": 27.96490382241098
+            },
+            "school_rating_index": 7,
+            "school_dist": "4.4 km"
+        },
+        {
+            "listing_id": "PP-326149",
+            "heading": "Stunning 4 BR Penthouse - Randburg",
+            "asking_price": "R 5160000",
+            "location_name": "123 Rivonia Road, Randburg",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "388 m²",
+            "time_on_market": "20 days",
+            "geo": {
+                "lat": -26.084325160217148,
+                "lon": 27.973692419948588
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.7 km"
+        }
+    ]
+}

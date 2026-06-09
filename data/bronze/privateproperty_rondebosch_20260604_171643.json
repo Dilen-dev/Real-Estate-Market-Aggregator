@@ -1,0 +1,248 @@
+{
+    "source": "privateproperty",
+    "suburb": "Rondebosch",
+    "scraped_at": "2026-06-04T17:16:43.044103",
+    "listings_count": 15,
+    "data": [
+        {
+            "listing_id": "PP-517545",
+            "heading": "Stunning 1 BR Apartment - Rondebosch",
+            "asking_price": "R2430k",
+            "location_name": "125 Rivonia Road, Rondebosch",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "107 sqm",
+            "time_on_market": "28 days",
+            "geo": {
+                "lat": -33.96317708375235,
+                "lon": 18.470926459963255
+            },
+            "school_rating_index": 10,
+            "school_dist": "1.1 km"
+        },
+        {
+            "listing_id": "PP-318233",
+            "heading": "Stunning 3 BR Apartment - Rondebosch",
+            "asking_price": "R 1440000",
+            "location_name": "74 West Street, Rondebosch",
+            "bed_count": "3 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "72 sqm",
+            "time_on_market": "59 days",
+            "geo": {
+                "lat": -33.968044603237004,
+                "lon": 18.47341378588041
+            },
+            "school_rating_index": 9,
+            "school_dist": "0.4 km"
+        },
+        {
+            "listing_id": "PP-434520",
+            "heading": "Stunning 3 BR House - Rondebosch",
+            "asking_price": "R6220k",
+            "location_name": "38 Grayston Drive, Rondebosch",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "308 m²",
+            "time_on_market": "52 days",
+            "geo": {
+                "lat": -33.96778633939296,
+                "lon": 18.484166786320166
+            },
+            "school_rating_index": 10,
+            "school_dist": "1.6 km"
+        },
+        {
+            "listing_id": "PP-954789",
+            "heading": "Stunning 5 BR Penthouse - Rondebosch",
+            "asking_price": "R 4940000",
+            "location_name": "96 Beach Road, Rondebosch",
+            "bed_count": "5 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "231 m²",
+            "time_on_market": "15 days",
+            "geo": {
+                "lat": -33.97223437743962,
+                "lon": 18.465658439670058
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.3 km"
+        },
+        {
+            "listing_id": "PP-142031",
+            "heading": "Stunning 3 BR House - Rondebosch",
+            "asking_price": "R 14390000",
+            "location_name": "33 Liesbeek Parkway, Rondebosch",
+            "bed_count": "3 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "587 Square Meters",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -33.97254050463796,
+                "lon": 18.48325275125384
+            },
+            "school_rating_index": 10,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-391417",
+            "heading": "Stunning 2 BR Cluster House - Rondebosch",
+            "asking_price": "R 4340000",
+            "location_name": "170 Helen Joseph Street, Rondebosch",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "190 m²",
+            "time_on_market": "49 days",
+            "geo": {
+                "lat": -33.97156234828045,
+                "lon": 18.480258698561794
+            },
+            "school_rating_index": 9,
+            "school_dist": "2.0 km"
+        },
+        {
+            "listing_id": "PP-477076",
+            "heading": "Stunning 4 BR Cluster House - Rondebosch",
+            "asking_price": "R 3540000",
+            "location_name": "239 Grayston Drive, Rondebosch",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "202 m²",
+            "time_on_market": "59 days",
+            "geo": {
+                "lat": -33.97018096638409,
+                "lon": 18.47882449395547
+            },
+            "school_rating_index": 8,
+            "school_dist": "4.3 km"
+        },
+        {
+            "listing_id": "PP-129663",
+            "heading": "Stunning 3 BR Townhouse - Rondebosch",
+            "asking_price": "R 2950000",
+            "location_name": "5 Rivonia Road, Rondebosch",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "148 sqm",
+            "time_on_market": "48 days",
+            "geo": {
+                "lat": -33.958400678086385,
+                "lon": 18.476462285766196
+            },
+            "school_rating_index": 10,
+            "school_dist": "1.3 km"
+        },
+        {
+            "listing_id": "PP-741501",
+            "heading": "Stunning 4 BR House - Rondebosch",
+            "asking_price": "R 9830000",
+            "location_name": "98 Campground Road, Rondebosch",
+            "bed_count": "4 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "535 m²",
+            "time_on_market": "14 days",
+            "geo": {
+                "lat": -33.97678373767123,
+                "lon": 18.480699265223826
+            },
+            "school_rating_index": 10,
+            "school_dist": "0.4 km"
+        },
+        {
+            "listing_id": "PP-425700",
+            "heading": "Stunning 5 BR Penthouse - Rondebosch",
+            "asking_price": "R 6810000",
+            "location_name": "207 Somerset Road, Rondebosch",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "355 Square Meters",
+            "time_on_market": "51 days",
+            "geo": {
+                "lat": -33.96491095900764,
+                "lon": 18.47115825353221
+            },
+            "school_rating_index": 10,
+            "school_dist": "3.7 km"
+        },
+        {
+            "listing_id": "PP-959311",
+            "heading": "Stunning 4 BR House - Rondebosch",
+            "asking_price": "R7540k",
+            "location_name": "22 Beach Road, Rondebosch",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "466 sqm",
+            "time_on_market": "38 days",
+            "geo": {
+                "lat": -33.970820989789175,
+                "lon": 18.478808973513686
+            },
+            "school_rating_index": 9,
+            "school_dist": "1.2 km"
+        },
+        {
+            "listing_id": "PP-132989",
+            "heading": "Stunning 3 BR Townhouse - Rondebosch",
+            "asking_price": "R3850k",
+            "location_name": "18 William Nicol Drive, Rondebosch",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "167 m²",
+            "time_on_market": "14 days",
+            "geo": {
+                "lat": -33.96275679826494,
+                "lon": 18.4800247998399
+            },
+            "school_rating_index": 8,
+            "school_dist": "3.6 km"
+        },
+        {
+            "listing_id": "PP-357778",
+            "heading": "Stunning 1 BR Apartment - Rondebosch",
+            "asking_price": "R 940000",
+            "location_name": "104 Campground Road, Rondebosch",
+            "bed_count": "1 Beds",
+            "bath_count": "1 Bath",
+            "floor_area": "51 m²",
+            "time_on_market": "149 days",
+            "geo": {
+                "lat": -33.95805589907617,
+                "lon": 18.468989416435136
+            },
+            "school_rating_index": 8,
+            "school_dist": "0.2 km"
+        },
+        {
+            "listing_id": "PP-608325",
+            "heading": "Stunning 5 BR Penthouse - Rondebosch",
+            "asking_price": "R 5650000",
+            "location_name": "18 Main Road, Rondebosch",
+            "bed_count": "5 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "340 Square Meters",
+            "time_on_market": "4 days",
+            "geo": {
+                "lat": -33.966541136690125,
+                "lon": 18.467984965571773
+            },
+            "school_rating_index": 8,
+            "school_dist": "1.9 km"
+        },
+        {
+            "listing_id": "PP-902974",
+            "heading": "Stunning 2 BR Cluster House - Rondebosch",
+            "asking_price": "R2470k",
+            "location_name": "48 Main Road, Rondebosch",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "167 Square Meters",
+            "time_on_market": "56 days",
+            "geo": {
+                "lat": -33.95859878317909,
+                "lon": 18.48240026405807
+            },
+            "school_rating_index": 9,
+            "school_dist": "4.3 km"
+        }
+    ]
+}

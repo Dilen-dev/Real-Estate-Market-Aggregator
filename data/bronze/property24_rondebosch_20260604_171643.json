@@ -1,0 +1,296 @@
+{
+    "source": "property24",
+    "suburb": "Rondebosch",
+    "scraped_at": "2026-06-04T17:16:43.043582",
+    "listings_count": 16,
+    "data": [
+        {
+            "id": "p24-857247621",
+            "title": "5 Bed House in Rondebosch",
+            "price_raw": "R 7 870 000",
+            "address_raw": "201 Rivonia Road, Rondebosch, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "2 Bathrooms",
+                "Erf Size 423 m²"
+            ],
+            "days_listed": "121 days ago",
+            "latitude": -33.958072492858236,
+            "longitude": 18.46579497572708,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 0.5
+            }
+        },
+        {
+            "id": "p24-359323089",
+            "title": "1 Bed Apartment in Rondebosch",
+            "price_raw": "R 2 430 000",
+            "address_raw": "125 Rivonia Road, Rondebosch, Cape Town",
+            "features": [
+                "1 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 107 m²"
+            ],
+            "days_listed": "28 days ago",
+            "latitude": -33.96319782967845,
+            "longitude": 18.470944195344664,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 1.1
+            }
+        },
+        {
+            "id": "p24-271893503",
+            "title": "4 Bed Cluster House in Rondebosch",
+            "price_raw": "R 3 600 000",
+            "address_raw": "243 Beach Road, Rondebosch, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 217 m²"
+            ],
+            "days_listed": "12 days ago",
+            "latitude": -33.972343645518364,
+            "longitude": 18.482450084882778,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 4.4
+            }
+        },
+        {
+            "id": "p24-328595693",
+            "title": "3 Bed House in Rondebosch",
+            "price_raw": "R 8 150 000",
+            "address_raw": "137 Campground Road, Rondebosch, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 366 m²"
+            ],
+            "days_listed": "4 days ago",
+            "latitude": -33.97584623479756,
+            "longitude": 18.469796428568873,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 1.4
+            }
+        },
+        {
+            "id": "p24-586720188",
+            "title": "5 Bed Penthouse in Rondebosch",
+            "price_raw": "R 4 940 000",
+            "address_raw": "96 Beach Road, Rondebosch, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 331 m²"
+            ],
+            "days_listed": "15 days ago",
+            "latitude": -33.97222215152201,
+            "longitude": 18.465648140325992,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 3.3
+            }
+        },
+        {
+            "id": "p24-813616895",
+            "title": "2 Bed Cluster House in Rondebosch",
+            "price_raw": "R 4 340 000",
+            "address_raw": "170 Helen Joseph Street, Rondebosch, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 190 m²"
+            ],
+            "days_listed": "49 days ago",
+            "latitude": -33.97152563217155,
+            "longitude": 18.480278868241783,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 2.0
+            }
+        },
+        {
+            "id": "p24-298100207",
+            "title": "4 Bed Cluster House in Rondebosch",
+            "price_raw": "R 3 540 000",
+            "address_raw": "239 Grayston Drive, Rondebosch, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Floor Size 202 m²"
+            ],
+            "days_listed": "59 days ago",
+            "latitude": -33.970139409769764,
+            "longitude": 18.47880298166143,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 4.3
+            }
+        },
+        {
+            "id": "p24-640834699",
+            "title": "3 Bed Townhouse in Rondebosch",
+            "price_raw": "R 2 950 000",
+            "address_raw": "5 Rivonia Road, Rondebosch, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 248 m²"
+            ],
+            "days_listed": "48 days ago",
+            "latitude": -33.95841233495376,
+            "longitude": 18.476423315625137,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 1.3
+            }
+        },
+        {
+            "id": "p24-804354317",
+            "title": "5 Bed Penthouse in Rondebosch",
+            "price_raw": "R 8 650 000",
+            "address_raw": "75 Jan Smuts Avenue, Rondebosch, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 345 m²"
+            ],
+            "days_listed": "3 days ago",
+            "latitude": -33.969689860034805,
+            "longitude": 18.47160280379467,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 1.9
+            }
+        },
+        {
+            "id": "p24-251005735",
+            "title": "4 Bed House in Rondebosch",
+            "price_raw": "R 9 830 000",
+            "address_raw": "98 Campground Road, Rondebosch, Cape Town",
+            "features": [
+                "4 Bedrooms",
+                "5 Bathrooms",
+                "Erf Size 635 m²"
+            ],
+            "days_listed": "14 days ago",
+            "latitude": -33.97682593072375,
+            "longitude": 18.480716668389878,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 0.4
+            }
+        },
+        {
+            "id": "p24-380576875",
+            "title": "2 Bed Apartment in Rondebosch",
+            "price_raw": "R 2 160 000",
+            "address_raw": "248 Somerset Road, Rondebosch, Cape Town",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 100 m²"
+            ],
+            "days_listed": "62 days ago",
+            "latitude": -33.96867792158283,
+            "longitude": 18.483447186482785,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 3.4
+            }
+        },
+        {
+            "id": "p24-982269174",
+            "title": "5 Bed Penthouse in Rondebosch",
+            "price_raw": "R 6 810 000",
+            "address_raw": "207 Somerset Road, Rondebosch, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 355 m²"
+            ],
+            "days_listed": "51 days ago",
+            "latitude": -33.9648647525612,
+            "longitude": 18.47112642631977,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 3.7
+            }
+        },
+        {
+            "id": "p24-768140048",
+            "title": "3 Bed Apartment in Rondebosch",
+            "price_raw": "R 1 950 000",
+            "address_raw": "100 Jan Smuts Avenue, Rondebosch, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "1 Bathrooms",
+                "Erf Size 202 m²"
+            ],
+            "days_listed": "25 days ago",
+            "latitude": -33.97876398171636,
+            "longitude": 18.470262907971307,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 2.5
+            }
+        },
+        {
+            "id": "p24-255073108",
+            "title": "1 Bed Apartment in Rondebosch",
+            "price_raw": "R 940 000",
+            "address_raw": "104 Campground Road, Rondebosch, Cape Town",
+            "features": [
+                "1 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 51 m²"
+            ],
+            "days_listed": "149 days ago",
+            "latitude": -33.95800993978329,
+            "longitude": 18.468979964673817,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 0.2
+            }
+        },
+        {
+            "id": "p24-506377225",
+            "title": "5 Bed Penthouse in Rondebosch",
+            "price_raw": "R 5 650 000",
+            "address_raw": "18 Main Road, Rondebosch, Cape Town",
+            "features": [
+                "5 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 440 m²"
+            ],
+            "days_listed": "4 days ago",
+            "latitude": -33.96652630314622,
+            "longitude": 18.467960648381407,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.9
+            }
+        },
+        {
+            "id": "p24-533185061",
+            "title": "3 Bed Apartment in Rondebosch",
+            "price_raw": "R 2 610 000",
+            "address_raw": "92 West Street, Rondebosch, Cape Town",
+            "features": [
+                "3 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 116 m²"
+            ],
+            "days_listed": "128 days ago",
+            "latitude": -33.95899525252061,
+            "longitude": 18.48000136716208,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 2.6
+            }
+        }
+    ]
+}

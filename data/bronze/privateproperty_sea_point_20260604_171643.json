@@ -1,0 +1,216 @@
+{
+    "source": "privateproperty",
+    "suburb": "Sea Point",
+    "scraped_at": "2026-06-04T17:16:43.036497",
+    "listings_count": 13,
+    "data": [
+        {
+            "listing_id": "PP-401755",
+            "heading": "Stunning 4 BR Cluster House - Sea Point",
+            "asking_price": "R 3830000",
+            "location_name": "122 Main Road, Sea Point",
+            "bed_count": "4 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "111 Square Meters",
+            "time_on_market": "35 days",
+            "geo": {
+                "lat": -33.92873289634679,
+                "lon": 18.39968978579984
+            },
+            "school_rating_index": 5,
+            "school_dist": "4.5 km"
+        },
+        {
+            "listing_id": "PP-284302",
+            "heading": "Stunning 4 BR Cluster House - Sea Point",
+            "asking_price": "R 5020000",
+            "location_name": "171 Jan Smuts Avenue, Sea Point",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "172 Square Meters",
+            "time_on_market": "48 days",
+            "geo": {
+                "lat": -33.92840971045584,
+                "lon": 18.390331974888678
+            },
+            "school_rating_index": 9,
+            "school_dist": "1.5 km"
+        },
+        {
+            "listing_id": "PP-429223",
+            "heading": "Stunning 4 BR House - Sea Point",
+            "asking_price": "R 15870000",
+            "location_name": "31 West Street, Sea Point",
+            "bed_count": "4 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "547 m²",
+            "time_on_market": "37 days",
+            "geo": {
+                "lat": -33.91358352300695,
+                "lon": 18.38977633358693
+            },
+            "school_rating_index": 6,
+            "school_dist": "2.1 km"
+        },
+        {
+            "listing_id": "PP-867677",
+            "heading": "Stunning 5 BR Penthouse - Sea Point",
+            "asking_price": "R 5040000",
+            "location_name": "43 Helen Joseph Street, Sea Point",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "181 m²",
+            "time_on_market": "82 days",
+            "geo": {
+                "lat": -33.93024276898042,
+                "lon": 18.379332316703774
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-174242",
+            "heading": "Stunning 4 BR Penthouse - Sea Point",
+            "asking_price": "R 8600000",
+            "location_name": "17 Helen Joseph Street, Sea Point",
+            "bed_count": "4 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "333 Square Meters",
+            "time_on_market": "68 days",
+            "geo": {
+                "lat": -33.92373885097573,
+                "lon": 18.39681459523677
+            },
+            "school_rating_index": 4,
+            "school_dist": "3.0 km"
+        },
+        {
+            "listing_id": "PP-518242",
+            "heading": "Stunning 1 BR Apartment - Sea Point",
+            "asking_price": "R 2530000",
+            "location_name": "36 Somerset Road, Sea Point",
+            "bed_count": "1 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "102 m²",
+            "time_on_market": "124 days",
+            "geo": {
+                "lat": -33.92635082202397,
+                "lon": 18.389162993531507
+            },
+            "school_rating_index": 7,
+            "school_dist": "0.4 km"
+        },
+        {
+            "listing_id": "PP-110674",
+            "heading": "Stunning 4 BR House - Sea Point",
+            "asking_price": "R 10830000",
+            "location_name": "126 Liesbeek Parkway, Sea Point",
+            "bed_count": "4 Beds",
+            "bath_count": "5 Bath",
+            "floor_area": "482 m²",
+            "time_on_market": "36 days",
+            "geo": {
+                "lat": -33.919700602152055,
+                "lon": 18.396359043487884
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-599473",
+            "heading": "Stunning 3 BR Cluster House - Sea Point",
+            "asking_price": "R 4580000",
+            "location_name": "139 Grayston Drive, Sea Point",
+            "bed_count": "3 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "214 sqm",
+            "time_on_market": "53 days",
+            "geo": {
+                "lat": -33.90733410189217,
+                "lon": 18.38143499816755
+            },
+            "school_rating_index": 4,
+            "school_dist": "0.5 km"
+        },
+        {
+            "listing_id": "PP-245633",
+            "heading": "Stunning 2 BR Townhouse - Sea Point",
+            "asking_price": "R 4140000",
+            "location_name": "13 Grayston Drive, Sea Point",
+            "bed_count": "2 Beds",
+            "bath_count": "3 Bath",
+            "floor_area": "130 Square Meters",
+            "time_on_market": "12 days",
+            "geo": {
+                "lat": -33.91046908016985,
+                "lon": 18.389755658159057
+            },
+            "school_rating_index": 6,
+            "school_dist": "0.9 km"
+        },
+        {
+            "listing_id": "PP-888839",
+            "heading": "Stunning 3 BR House - Sea Point",
+            "asking_price": "R 19980000",
+            "location_name": "86 Helen Joseph Street, Sea Point",
+            "bed_count": "3 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "596 sqm",
+            "time_on_market": "18 days",
+            "geo": {
+                "lat": -33.91604052216279,
+                "lon": 18.383043007467073
+            },
+            "school_rating_index": 7,
+            "school_dist": "4.2 km"
+        },
+        {
+            "listing_id": "PP-358684",
+            "heading": "Stunning 2 BR Cluster House - Sea Point",
+            "asking_price": "R 6660000",
+            "location_name": "70 William Nicol Drive, Sea Point",
+            "bed_count": "2 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "197 sqm",
+            "time_on_market": "69 days",
+            "geo": {
+                "lat": -33.920909752514575,
+                "lon": 18.39299524136168
+            },
+            "school_rating_index": 9,
+            "school_dist": "3.4 km"
+        },
+        {
+            "listing_id": "PP-392687",
+            "heading": "Stunning 5 BR House - Sea Point",
+            "asking_price": "R 4120000",
+            "location_name": "123 Jan Smuts Avenue, Sea Point",
+            "bed_count": "5 Beds",
+            "bath_count": "4 Bath",
+            "floor_area": "198 m²",
+            "time_on_market": "6 days",
+            "geo": {
+                "lat": -33.91979566783099,
+                "lon": 18.380262657725556
+            },
+            "school_rating_index": 6,
+            "school_dist": "3.2 km"
+        },
+        {
+            "listing_id": "PP-457716",
+            "heading": "Stunning 4 BR Cluster House - Sea Point",
+            "asking_price": "R 3720000",
+            "location_name": "178 West Street, Sea Point",
+            "bed_count": "4 Beds",
+            "bath_count": "2 Bath",
+            "floor_area": "125 m²",
+            "time_on_market": "14 days",
+            "geo": {
+                "lat": -33.92573975875247,
+                "lon": 18.38837056469566
+            },
+            "school_rating_index": 6,
+            "school_dist": "3.3 km"
+        }
+    ]
+}

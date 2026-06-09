@@ -1,0 +1,278 @@
+{
+    "source": "property24",
+    "suburb": "Sandton",
+    "scraped_at": "2026-06-04T17:16:43.015810",
+    "listings_count": 15,
+    "data": [
+        {
+            "id": "p24-722440463",
+            "title": "4 Bed Townhouse in Sandton",
+            "price_raw": "R 4 210 000",
+            "address_raw": "222 Jan Smuts Avenue, Sandton, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 239 m²"
+            ],
+            "days_listed": "81 days ago",
+            "latitude": -26.102088907453066,
+            "longitude": 28.05614015553349,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 1.3
+            }
+        },
+        {
+            "id": "p24-111015134",
+            "title": "5 Bed Penthouse in Sandton",
+            "price_raw": "R 9 270 000",
+            "address_raw": "18 Liesbeek Parkway, Sandton, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 476 m²"
+            ],
+            "days_listed": "2 days ago",
+            "latitude": -26.11740529022891,
+            "longitude": 28.0531269593304,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 0.4
+            }
+        },
+        {
+            "id": "p24-855820680",
+            "title": "4 Bed House in Sandton",
+            "price_raw": "R 8 720 000",
+            "address_raw": "171 Campground Road, Sandton, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 451 m²"
+            ],
+            "days_listed": "75 days ago",
+            "latitude": -26.09702204778672,
+            "longitude": 28.068305053253162,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 0.6
+            }
+        },
+        {
+            "id": "p24-167042132",
+            "title": "3 Bed Apartment in Sandton",
+            "price_raw": "R 3 520 000",
+            "address_raw": "29 West Street, Sandton, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 118 m²"
+            ],
+            "days_listed": "5 days ago",
+            "latitude": -26.108942220804433,
+            "longitude": 28.050692698501553,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 2.1
+            }
+        },
+        {
+            "id": "p24-256898250",
+            "title": "2 Bed Cluster House in Sandton",
+            "price_raw": "R 2 610 000",
+            "address_raw": "187 Somerset Road, Sandton, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 111 m²"
+            ],
+            "days_listed": "8 days ago",
+            "latitude": -26.11126982044149,
+            "longitude": 28.0671443216865,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 3.7
+            }
+        },
+        {
+            "id": "p24-395659996",
+            "title": "4 Bed House in Sandton",
+            "price_raw": "R 5 210 000",
+            "address_raw": "6 West Street, Sandton, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "5 Bathrooms",
+                "Erf Size 275 m²"
+            ],
+            "days_listed": "52 days ago",
+            "latitude": -26.115131608803566,
+            "longitude": 28.046558465046072,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 2.5
+            }
+        },
+        {
+            "id": "p24-629954744",
+            "title": "4 Bed Penthouse in Sandton",
+            "price_raw": "R 8 800 000",
+            "address_raw": "248 Somerset Road, Sandton, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "3 Bathrooms",
+                "Erf Size 448 m²"
+            ],
+            "days_listed": "2 days ago",
+            "latitude": -26.10880948463462,
+            "longitude": 28.062715439674125,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 3.0
+            }
+        },
+        {
+            "id": "p24-439176372",
+            "title": "4 Bed Penthouse in Sandton",
+            "price_raw": "R 12 480 000",
+            "address_raw": "80 Grayston Drive, Sandton, Johannesburg",
+            "features": [
+                "4 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 384 m²"
+            ],
+            "days_listed": "2 days ago",
+            "latitude": -26.096632664211178,
+            "longitude": 28.06221012463288,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 0.6
+            }
+        },
+        {
+            "id": "p24-137131570",
+            "title": "1 Bed Apartment in Sandton",
+            "price_raw": "R 1 090 000",
+            "address_raw": "68 Jan Smuts Avenue, Sandton, Johannesburg",
+            "features": [
+                "1 Bedrooms",
+                "1 Bathrooms",
+                "Floor Size 50 m²"
+            ],
+            "days_listed": "135 days ago",
+            "latitude": -26.112986624017655,
+            "longitude": 28.060580000929576,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 4.2
+            }
+        },
+        {
+            "id": "p24-699721128",
+            "title": "5 Bed Penthouse in Sandton",
+            "price_raw": "R 6 780 000",
+            "address_raw": "177 Rivonia Road, Sandton, Johannesburg",
+            "features": [
+                "5 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 215 m²"
+            ],
+            "days_listed": "58 days ago",
+            "latitude": -26.11594327294799,
+            "longitude": 28.05239173014298,
+            "school_info": {
+                "rating": 8,
+                "distance_km": 2.0
+            }
+        },
+        {
+            "id": "p24-709259041",
+            "title": "2 Bed Cluster House in Sandton",
+            "price_raw": "R 5 790 000",
+            "address_raw": "231 Main Road, Sandton, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 172 m²"
+            ],
+            "days_listed": "132 days ago",
+            "latitude": -26.116280049376794,
+            "longitude": 28.047176469819703,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 0.9
+            }
+        },
+        {
+            "id": "p24-911669503",
+            "title": "3 Bed Townhouse in Sandton",
+            "price_raw": "R 4 480 000",
+            "address_raw": "218 Beach Road, Sandton, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 177 m²"
+            ],
+            "days_listed": "118 days ago",
+            "latitude": -26.10171804633012,
+            "longitude": 28.051070761078144,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 1.6
+            }
+        },
+        {
+            "id": "p24-202845529",
+            "title": "3 Bed Cluster House in Sandton",
+            "price_raw": "R 2 720 000",
+            "address_raw": "66 Rivonia Road, Sandton, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 102 m²"
+            ],
+            "days_listed": "33 days ago",
+            "latitude": -26.101273812542487,
+            "longitude": 28.0632313696318,
+            "school_info": {
+                "rating": 9,
+                "distance_km": 3.1
+            }
+        },
+        {
+            "id": "p24-450954872",
+            "title": "3 Bed House in Sandton",
+            "price_raw": "R 11 900 000",
+            "address_raw": "133 William Nicol Drive, Sandton, Johannesburg",
+            "features": [
+                "3 Bedrooms",
+                "4 Bathrooms",
+                "Floor Size 532 m²"
+            ],
+            "days_listed": "48 days ago",
+            "latitude": -26.118475094240242,
+            "longitude": 28.067727748847368,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 1.0
+            }
+        },
+        {
+            "id": "p24-257548603",
+            "title": "2 Bed Apartment in Sandton",
+            "price_raw": "R 1 930 000",
+            "address_raw": "1 Main Road, Sandton, Johannesburg",
+            "features": [
+                "2 Bedrooms",
+                "2 Bathrooms",
+                "Floor Size 57 m²"
+            ],
+            "days_listed": "25 days ago",
+            "latitude": -26.101593850308475,
+            "longitude": 28.04706359377405,
+            "school_info": {
+                "rating": 10,
+                "distance_km": 2.2
+            }
+        }
+    ]
+}
